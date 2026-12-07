@@ -1,0 +1,374 @@
+# World History
+
+## Creation of the Universe
+
+## Angel's Era
+
+## Atlantean Era
+
+### BE.13504
+
+The end of the Atlantean Empire.
+
+## Pre-Alliance Era
+
+### BE.35
+
+After losing the war in Ukraine Russia finds itself severly weakened. China
+uses this to force Russia into a federation, and at the same time invades
+several nearby countries to strenghten its borders. The People's Repubic of
+Greater Asia is born, dominated by the former Chinese leadership.
+The world watches it happening.
+
+### BE.32
+
+To counter the increasting influence of the PRoGA in the Far East, Japan, Korea
+and Taiwan sign the treaty of Seoul, officially forming the Far Eastern Union.
+
+### BE.30
+
+After the North Korean terrorist attacks on Seul the government of the Far
+Eastern Union is overthrown by the military, and the Japanese Shogunate is
+formed to concentrate government authority under military control.
+
+### BE.29
+
+<div align="center">
+    <img src="./earth_before_ww3.png" alt="Earth Before World War III"/>
+</div>
+
+### BE.26 (AD 2012)
+
+#### December 21
+
+The End of the World. The war in Asia reaches a point when the PRoGA launches
+an all-out nuclear strike against Japanese and European targets. Japan,
+America and the EU respond with nuclear weapons as well.
+
+The explosions kill almost four billion people instantly, but what follows is
+even worse. The constant nuclear explosions create a worldwide EMP storm that
+technically wipes out all life on the surface. Only few people survive in
+underground shelters.
+
+### BE.25
+
+#### January
+
+The leaders of the remaining countries sign the treaty that officially ends
+World War III. The treaty also contains plans for a cooperation between the
+nations to somehow escape the dying planet end evacuate the survivors to the
+Moon.
+
+### BE.21
+
+Project Starlight officially begins in cooperation between the Japanese
+Shogunate, the North American Union and the European Union. A goal is to build
+a spaceship that is capable to leave Earth and return safely.
+
+### BE.10
+
+After someone breaks into the Japanese shelter the Japanese science team finds
+cruical data that helps them achieve the breakthrough needed to complete the
+shield system that would be able to protect the Starlight when flying in the
+hostile atmosphere of Earth.
+
+### BE.9
+
+The first successful flight of the Starlight. The shuttle leaves Earth’s
+atmosphere and returns safely. In the next few months six other shuttles are
+built and the ships begin mapping the Moon looking for a place to build a
+colony where humanity can survive.
+
+### BE.7
+
+The construction of Colony Eden begins on the Moon in the Copernicus Crater.
+
+### BE.2
+
+The initial construction of Colony Eden is finished. The survivors start moving
+from Earth to the Moon. The evacuation process takes almost two years. During
+that time the colony constantly expands.
+
+### AE.1
+
+The last survivor leaves the shelters on Earth and move to Colony Eden on the
+Moon. The Grand Mission is officially finished. Out of 8 billion people, less
+than 2 million survived the destruction of Earth.
+
+### AE.97
+
+It is clear that Colony Eden will not be able to sustain human life for long,
+so the nations agree to build an emigrant fleet and start searching for a new
+habitable planet. All nations begin the construction of massive colony ships
+that will carry the survivors during the journey. They also start building a
+military fleet to defend the colony ships during the voyage.
+
+### AE.109
+
+The fleet carrying the last survivors of humanity leave Colony Eden and head
+towards the Alpha Centauri system in hope of finding a habitable planet there.
+
+### AE.446
+
+#### March
+
+The tension is constantly increasing between the fleet’s various nations
+leading to the Black Wednesday, when almost two hundread people die during the
+riots that broke out because of a European police officer killing a Japanese
+worker.
+
+#### May
+
+**May 19:** Hostilites between the nations reach the point when the Japanese
+Shogunate decides to leave the fleet and search for a new home on their own.
+
+**May 20:** Just after the separation the fleet is caught in an
+interdimensional storm sending all ships to an alternate reality of Earth’s
+past and scattering them in multiple star systems.
+
+**May 22:** The first Japanese expedition lands in planet Mirai in the Edo
+system.
+
+**May 24:** The first NAU expedition lands in planet Washington in the Virginia
+system.
+
+#### June
+
+**Jun 2:** The first European expedition lands in Planet London in the England
+system.
+
+**Jun 5:** Neo-Tokyo is founded on Mirai. The city will be the new capital of
+the Japanese Shogunate in the coming centuries.
+
+### AE.447
+
+#### January
+
+The Japanese colony is growing constantly. Explorers discover ancient ruins on
+Mirai.
+
+#### March
+
+EU explorers discover ancient shipwrecks in the England system.
+
+### AE.463
+
+Japanese scientist discover a hypergate drifting at the edge of the Edo system.
+Despite constant studies they fail to activate the gate for centuries.
+
+### AE.503
+
+The first Japanese ship successfully opens a jump gate to hyperspace. In the
+following years the Shogunate starts to chart and colonize the nearby star
+systems.
+
+### AE.555
+
+The first successful European hyperspace jump experiments.
+
+### AE.564
+
+An EU explorer makes contact with the NAU colony in the Virginia system.
+
+## Alliance Era
+
+### AE.565
+
+Leaders of the EU and the NAU sign the Treaty of Washington renewing the old
+alliance between the two countries.
+
+### AE.615
+
+Contact is established with all the human nations except the Shogunate.
+The first expansion era starts as all nations begin colonizing the nearby star
+systems.
+
+### AE.666
+
+#### April
+
+**April 7:** First contact with an alien race. An NAU explorer meets a Grey
+warship in an uncharted system. The grey ship attacks the humans as soon as the
+first visual contact is made. They believe that the Atlanteans have returned
+trying to enslave their race again. What follows is the First Grey War.
+
+#### May
+
+**May 13:** After several smaller skirmishes the joint NAU-EU fleet is attacked
+by the Grey 7th fleet in the LX-4523 system. Despite having more ships the
+human fleet is destroyed within an hour by the technologically superior Greys,
+who continue their advance.
+
+**May 17:** A few days after the battle of LX-4523 the grey fleet attacks the
+NAU colony in the Alaska system. The peaceful agricultural colony is wiped out
+by orbital bombardments resulting in more than one million deaths. It is clear
+that the NAU-EU alliance doesn’t have the strength to stop the greys.
+
+**May 19:** The Treaty of London unites the human nations against the
+approaching grey threat. The Human Alliance and the Alliance Defense Force is
+officially created.
+
+#### June
+
+**June 25:** The Battle of Delaware. The grey fleet arrives to the Delaware
+system and attacks the colonies of Wilmington and Georgetown defended by the
+3rd NAU Fleet. The 5th Alliance Fleet surprises the grey supply fleet at the
+edge of the system and destroys it, while the 6th and 1st Alliance Fleets
+attack the grey invasion force near Georgetown. The colony and the fleets
+suffer great losses, but the grey fleet is annihilated and its survivors
+retreat into the uncharted territories behind LX-4523.
+
+### AE.667
+
+#### January
+
+**Jan 2:** Caribbean scouts discover five incoming Grey fleets who soon attack
+the Alaska system again.
+
+**Jan 5:** The Battle of Anchorage. The five Grey fleets are met by nine
+Alliance fleets. Despite the numerical advantage the humans have to retreat
+after suffering murderous losses. Alaska is captured by the Greys.
+
+**Jan 21:** After a small break the grey fleet continues to advance deeper into
+NAU territory. The Alliance fails to stop them and suffers murederous losses.
+
+#### April
+
+One year after the first contact with the Greys they already control ten key
+NAU systems: Alaska, Delaware, South Carolina, Pennsylvania, Connecticut,
+Massachusetts, Vermont, Maine, Floria and Texas. A Grey fleet also breaks into
+South American and Caribbean territories capturing the Barbados, Grenada,
+Trinidad and Columbia systems.
+
+At the same time an NAU explorer makes contact with another race, the Nooreans,
+who are at war with the Greys for centuries and are surprisingly similar to the
+humans, but they still have no idea of their common Atlantean origin. At the
+end of April Noorea joins the Alliance.
+
+#### May
+
+**May 5:** The Battle of Virginia. The main grey invasion force attacks the
+capital of the NAU, but suffers a devastating defeat from the Noorean Fleet.
+The Noorean intervention turns a lost war into a stalemate that lasts for years.
+
+### AE.668
+
+The Shogunate makes contact with the Predan Clans. The aggressive predan
+race initially sees the humans as a threat, but after the initial skirmishes
+they learn to respect them and they offer alliance to the Shogunate, which
+gains them an extremely valuable ally for the upcoming centuries.
+
+### AE.674
+
+#### January
+
+The Shogunate discovers a second hypergate in the Aomori system. Exploring the
+ancient ruins of Aomori III they also find the activation codes for the gate
+and activate it. The Shogunate begins sending explorers to through the gate to
+the Sapporo system and start charting the other side of the gate.
+
+#### February
+
+A Shogunate explorer discovers the human colonies. Although they stay hidden
+from the other nations they learn about the situtation and prepare to make
+contact with the Alliance.
+
+#### June
+
+The last Grey offensive of the war. A Grey fleet stronger than anyone seen
+before attacks the Alliance frontline breaking through towards Virginia. In
+the second battle of Virginia almost the whole remaining Alliance fleet meets
+the incoming Grey threat but without a real chance of winning. Even with the
+technologically superior Noorean Fleet the strength of the Grey Empire is
+overwhelming.
+
+But when all seem lost the Shogunate Imperial Guard joins the battle together
+with the Predan Clans and wipe out the Grey fleet without leaving a single
+survivor.
+
+#### July
+
+The Treaty of Alaska. The Grey Empire surrenders to the Human Alliance and
+retreats behind the pre-war borders. A DMZ is created along the NAU – Grey
+border. This border will be the only stable border of the Alliance in the
+coming age.
+
+### AE.675
+
+#### January
+
+The first year of the upcoming century that is called the Second Golden Age of
+Humanity. Internal disputes within the Alliance are at their lowest, and human
+territories start to expand rapidly due to the increasing usage of Noorean and
+Shogunate technology.
+
+### AE.703
+
+#### March
+
+A joint Shogunate – PRoGA expeditionary fleet makes contact with the Degran
+Empire, and establishes a colony near the Degran border.
+
+### August
+
+Seeing the rapid expansion of the human colony on the planet Miyamoto the
+distrustful degrans launch a preventive attack against the human fleet
+stationed near the colony and then massacre almost six million humans.
+
+As a result the 3rd and 5th Alliance Fleets attack the degran colonies near
+the border. Although the degrans are technologically superior and have stronger
+ships, they lack the numbers to easily defeat the Alliance. This leads to a ten
+year war.
+
+### AE.712
+
+#### November
+
+After years of fighting the war is finally reaches a decision point when the
+Alliance fleet loses the second battle of Miyamoto and has to agree to the
+degran cease fire, an agreement that won’t lead to a real peace treaty until
+the birth of the Orion Alliance.
+
+### AE.2864
+
+#### February
+
+The Shogunate explorer SNS Tachikaze recovers an ancient escape pod in the
+Amakusa system. A human-like baby is found on board, who is taken in to be
+raised by the ships’s captain, Nakamura Tetsuo, who names the child Shinsei.
+
+#### October
+
+The PRoGA secret service attempts to kidnap Shinsei. Nakamura Tetsuo and his
+wife die during the fighting, but Shinsei is saved by Nakamura Tetsuo's first
+officer. He takes Shinsei to his home system, Tochigi, in the territory of the
+Miyama Clan, and hides him in an orphanage.
+
+### AE.2879
+
+At the age of 15, to escape the orphanage, Shinsei joins the Miyama Clan Navy.
+His talents as a tactician are discovered and he is sent to the Imperial Fleet
+Academy.
+
+### AE.2883
+
+#### Februrary
+
+Nakamura Shinsei graduates from the Imperial Fleet Academy and returns to
+Tochigi, where, as the cost of his studies, he has to swear loyalty to the
+Miyama Clan ahd rejoin the Miyama Clan Navy as a retainer.
+
+One day later the Miyama Ichigo launches his doomed rebellion against the
+Shogunate.
+
+#### March
+
+The last remnants of Miyama's forces surrender. Miyama Ichigo is executed and
+his retainers, Shinsei included are marked as ronin.
+
+### AE.2893
+
+Shinsei is a disgraced lieutenant of the Shogunate Navy, and captain of the
+corvette Shiratsuyu, but without a chance of further promotion. That's when he
+is suddenly transferred to the Imperial Guard and promoted to lieutenant 
+commander.
