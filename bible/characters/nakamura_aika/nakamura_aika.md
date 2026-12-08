@@ -69,3 +69,7 @@ Playful, confident, charming and flirtatious.
 <div align="center">
     <img src="./nakamura_aika_concept2.png" alt="Nakamura Aika"/>
 </div>
+
+<div align="center">
+    <img src="./nakamura_aika_concept3.png" alt="Nakamura Aika"/>
+</div>

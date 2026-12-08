@@ -2,9 +2,43 @@
 
 ## Creation of the Universe
 
+About 13.8 billion years ago the Founders created the universe to serve as the
+place for their ultimate game of ascension.
+
 ## Angel's Era
 
+The first intelligent race that evolved in the new universe has been the
+Angels, who eventually started forming the world to their liking, creating the
+rules of physics and establishing the foundations of infinite realities and
+dimensions.
+
+Eventually as they refined their creations they created the galaxies, stars and
+planets, and also the first forms of life.
+
+But they miscalculated their capabilities. Shaping the entire universe was
+something that was beyond their power and led to the deterioration of their
+race, and about 5 billion years ago the race of Angels almost became extinct
+The few surviving Angels decided to focus only on the survival of their race.
+
+Ever since then the Angels are living on a fleet of starships hiding beyond the
+boundaries of galaxies.
+
+## Ling Era
+
+After the Angels left habitable space, many new species evolved and formed
+civilizations across countless realities.
+
+One such race has been the Lings, one of the first humanoid races. The lings
+built an empire spanning beyond the boundaries of realities and eventually
+became the strongest empire that ever existed in the universe. Eventually,
+they even arrived to the Milky Way of our reality.
+
 ## Atlantean Era
+
+Approximately 66 million years ago a Ling starship, the Astlan had a
+malfunction during inter-reality travel and crashed on Earth, in the area that
+is now known as the Mexican Gulf, near the Yucatan peninsula. The crash and the
+following climate change caused mass extinction on the planet.
 
 ### BE.13504
 
@@ -14,16 +48,19 @@ The end of the Atlantean Empire.
 
 ### BE.35
 
-After losing the war in Ukraine Russia finds itself severly weakened. China
-uses this to force Russia into a federation, and at the same time invades
-several nearby countries to strenghten its borders. The People's Repubic of
-Greater Asia is born, dominated by the former Chinese leadership.
-The world watches it happening.
+After losing the war in Ukraine Russia finds itself severly weakened. With its
+military and economy in ruins, there is nothing that sustains the old system.
+Civil war breaks out.
+
+China intervenes in the Russian civil war and deploys PLA forces to reestablish
+peace in Russia. On 29th of September the People’s Republic of Greater Asia is
+created from China, Russia, North Korea, Belarus, Georgia, Armenia and Mongolia.
 
 ### BE.32
 
 To counter the increasting influence of the PRoGA in the Far East, Japan, Korea
-and Taiwan sign the treaty of Seoul, officially forming the Far Eastern Union.
+Taiwan, the Philippines and Australia sign the treaty of Seoul, officially 
+forming the Pacific Co-Prosperity Sphere.
 
 ### BE.30
 
