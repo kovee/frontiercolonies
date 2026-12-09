@@ -59,8 +59,32 @@ created from China, Russia, North Korea, Belarus, Georgia, Armenia and Mongolia.
 ### BE.32
 
 To counter the increasting influence of the PRoGA in the Far East, Japan, Korea
-Taiwan, the Philippines and Australia sign the treaty of Seoul, officially 
+Taiwan, the Philippines and Australia sign the treaty of Seoul, officially
 forming the Pacific Co-Prosperity Sphere.
+
+In the same year, NATO and EU members agree on the establishment of the North
+Atlantic Union to serve both as an economic and military alliance against the
+increasing PRoGA threat. The PCPS immediately enters a military alliance with
+NAU.
+
+### BE.31
+
+While the cold war deepens between PRoGA and the NAU-PCPS alliance many
+Islamic counties gather at the First Teheran Summit and agree to join together
+and form the United Islamic Emirates creating another new great power in the
+Middle-East and North Africa.
+
+In response to the threat posed by the UIE the remaining African countries join
+together to form the African Commonwealth.
+
+The last remaining countries of Earth in Central and South America join
+together to form the Amazonian Republic and although formally independent, they
+align themselves with the PRoGA.
+
+The new power structure of Earth is basically settled at this point. The NAU
+and PCPS represents one of the main factions while the other major faction
+consists of the ProGA, UIE and the AR. The African Commonwealth and India stays
+mostly neutral.
 
 ### BE.30
 
@@ -68,24 +92,50 @@ After the North Korean terrorist attacks on Seul the government of the Far
 Eastern Union is overthrown by the military, and the Japanese Shogunate is
 formed to concentrate government authority under military control.
 
-### BE.29
+### BE.26 (AD 2012)
+
+Even though Taiwan joined the PCPS right when it formed in 2023 the PRoGA never
+officially acknowledged it as an independent country and kept the historical
+claim of China to the island, however they never attempted to annex the island
+until February.
+
+During the first days of the month PRoGA claimed several times that the
+new Shogunate government is attempting to organize a coup in the PRoGA. Then
+on 3rd of February a dirty bomb was detonated in Shanghai killing close to two
+million people and polluting the area for a long time.
+
+The PRoGA blamed the attack on the terrorist groups in Taiwan and attempted to
+invade the island while also preventing the rest of the Shogunate to join
+through diplomatic pressure, but the Sogunate treated the attack as declaration
+of war. Also due to an earlier defensive pact between the PCPS and the NAU the
+NAU also immediately declared war on the PRoGA, thus immediately opening a new
+front in Europe.
+
+Both the UIE and the AR joined the war on the side of PRoGA triggering the
+start of World War III.
+
+It immediately became evident that the PRoGA military was highly overconfident.
+Although they managed to establish a landing zone in Taiwan they got stopped
+from advancing further almost immediately.
+
+During the first days of March NAU forces captured Moscow and continued to
+advance East while Shogunate forces captured most of North Korea and the former
+Russian shoreline. In America NAU forces captured most of Mexico and continued
+to advance southward. The only success the other side could claim was the
+capture of a large portion of Turkey by the UIE, but even on that front they
+got stopped and slowly pushed back.
+To prevent losing the war completely PRoGA forces decided to escalate the
+conflict even further and launched an all-out nuclear attack against targets in
+Japan, Korea and Europe. The other side responded with similar nuclear strikes.
+
+The explosions killed almost four billion people instantly, but what followed
+was even worse. The constant nuclear explosions created a worldwide EMP storm
+that technically wiped out all life on the surface. Only few people survived in
+underground shelters.
 
 <div align="center">
     <img src="./earth_before_ww3.png" alt="Earth Before World War III"/>
 </div>
-
-### BE.26 (AD 2012)
-
-#### December 21
-
-The End of the World. The war in Asia reaches a point when the PRoGA launches
-an all-out nuclear strike against Japanese and European targets. Japan,
-America and the EU respond with nuclear weapons as well.
-
-The explosions kill almost four billion people instantly, but what follows is
-even worse. The constant nuclear explosions create a worldwide EMP storm that
-technically wipes out all life on the surface. Only few people survive in
-underground shelters.
 
 ### BE.25
 

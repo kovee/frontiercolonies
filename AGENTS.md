@@ -1,5 +1,9 @@
 # Repository Guidelines for AI Agents
 
+# Rules
+
+- Do not read or modify the contents of the notes directory.
+
 ## Directory Structure
 
 ```text

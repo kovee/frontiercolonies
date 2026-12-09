@@ -1,22 +1,8 @@
-StarlighT
-Az alkony éve
-S t a r l i g h T
-￼
-
-
-
-
-
-
-
-
-
-
-Az AlkonY ÉvE
-2895. március 1.
+# Az alkony éve
+2895. március 1.
 Valahol a világűrben
 
-	A hatalmas csillaghajó áramvonalas teste ragyogó ezüst-színben tündökölt, köszönhetően a közeli csillag kékesfehér fényének. Gyönyörű, letisztult, áramvonalas formája távol állt attól a képtől, amit a világegyetem gyarló lakói általában egy hadihajóról alkottak. Pedig az volt: az univerzum történelme során – ami jóval hosszabb, és komplikáltabb, semhogy átlagos halandók felfoghassák – valaha épített hadihajók legerősebbike. 
+A hatalmas csillaghajó áramvonalas teste ragyogó ezüst-színben tündökölt, köszönhetően a közeli csillag kékesfehér fényének. Gyönyörű, letisztult, áramvonalas formája távol állt attól a képtől, amit a világegyetem gyarló lakói általában egy hadihajóról alkottak. Pedig az volt: az univerzum történelme során – ami jóval hosszabb, és komplikáltabb, semhogy átlagos halandók felfoghassák – valaha épített hadihajók legerősebbike. 
 Alig néhány millió évvel a világegyetem születése után épült, fegyvereit is akkor használta utoljára. Abban a csatában, ami romba döntött mindent, és szinte az emlékét is kitörölte az Első Idők hatalmas, békés birodalmának.
 A hajó azóta a csillagokat járta. Megfordult mindenhol, ahol az intelligencia felütötte a fejét - vagy ahol fel kellett hogy üsse - jelenlétéről mégsem értesült szinte soha senki. Csak néhány beavatott akadt, aki tisztában volt a hajó küldetésével, és építőinek kilétével, ám ők mélyen hallgattak.
 Sokezer fedélzetének egyikén, egy közel három méter magas ablak előtt egy nő állt, és a közeli galaxis fenséges látványában gyönyörködött. Az emberektől első ránézésre csak természetellenesen kék szemében különbözött, na meg persze a hátából kinövő hófehér angyalszárnyakban, melyeket kékesen derengő aura övezett. Ezüstfehér egyenruhája éles kontrasztot alkotott hollófekete hajával, ami szárnyai közt egy platina csattal összefogva hullott alá.
@@ -35,9 +21,9 @@ A belépő férfi szótlanul csatlakozott az ablaknál álló nőhöz, tekintete
 2895. március 1.
 Az Androméda galaxis határán
 
-	Az űr végtelenjében sötét, komor flotta siklott távoli úticélja felé. Sokszázezer csillaghajóból állt, többségük városméretű, éjfekete csatacirkáló. 
-	A hajók illettek építőikhez, egy komor, megkeseredett fajhoz, amely már évezredek óta csak a pusztításnak élt. A flotta hajóinak fedélzetén e faj sokmillió képviselője tartott következő áldozata, a mit sem sejtő szomszédos galaxis felé. 
-	A legnagyobb csatacirkáló parancsnoki hídján csend honolt, csak néha hangzott el egy-egy halk parancsszó vagy jelentés. A hatalmas, hatlábú, rovarszerű lények érzelemmentesen és hatékonyan tették a dolgukat. A híd mögötti készenléti helyiségben két ilyen lény állt egy egész falat betöltő térkép előtt, ami következő célpontjukat mutatta.
+Az űr végtelenjében sötét, komor flotta siklott távoli úticélja felé. Sokszázezer csillaghajóból állt, többségük városméretű, éjfekete csatacirkáló. 
+A hajók illettek építőikhez, egy komor, megkeseredett fajhoz, amely már évezredek óta csak a pusztításnak élt. A flotta hajóinak fedélzetén e faj sokmillió képviselője tartott következő áldozata, a mit sem sejtő szomszédos galaxis felé. 
+A legnagyobb csatacirkáló parancsnoki hídján csend honolt, csak néha hangzott el egy-egy halk parancsszó vagy jelentés. A hatalmas, hatlábú, rovarszerű lények érzelemmentesen és hatékonyan tették a dolgukat. A híd mögötti készenléti helyiségben két ilyen lény állt egy egész falat betöltő térkép előtt, ami következő célpontjukat mutatta.
 - Ha a tervünk beválik, négy szoláris éven belül védtelenné válnak, talán hamarabb is. – mondta egyikük, akinek mellkasán két ezüstszín csíkkal díszített szalag feszült.
 - Ha beválik, Zarlog parancsnok! – akadékoskodott társa, kinek szalagján csak egyetlen ezüst csík látszott. – De mi van, ha nem? Az amtarok…
 - Bah! Tőlük félek a legkevésbé, Morad! – szakította félbe Zarlog. – Ötmillió éve is elsöpörtük őket, most sem lesz másként! Jobban aggasztanak az emberek!
