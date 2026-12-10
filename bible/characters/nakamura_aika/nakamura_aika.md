@@ -4,16 +4,93 @@ status: draft
 
 # Nakamura Aika
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: Nakamura Aika
+- **Nickname(s)**: [COMMON NICKNAMES OF THE CHARACTER]
+- **Callsign**: [CALLSIGN OF THE CHARACTER, IF ANY]
+
+## Appearance
+
 - **Race**: human
 - **Gender**: female
 - **Age**: 22
 - **Hair**: violet, long
 - **Eyes**: bright emerald green
 - **Height**: 170 cm
-- **Affiliations**:
-  - Nakamura Clan
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+- Arisaka DS-5000 data port behind her left ear
+- Arisaka HH-300 hair customizer, invisible, allows change of hair color
+- Arisaka DX-950 optical implants, invisible, allows change of eye color, and to act as a visual interface when connecting to computers
+- Arisaka WD-1000 watch implant in the left wrist
+
+### Visuals
+
+<p align="center">
+    <a href="./nakamura_aika_draft.png"><img src="./nakamura_aika_draft.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_closeup.png"><img src="./nakamura_aika_closeup.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept.png"><img src="./nakamura_aika_concept.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept2.png"><img src="./nakamura_aika_concept2.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept3.png"><img src="./nakamura_aika_concept3.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept4.png"><img src="./nakamura_aika_concept4.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept5.png"><img src="./nakamura_aika_concept5.png" alt="Nakamura Aika" width="400"></a>
+</p>
+
+## Affiliations
+
+- Nakamura Clan
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+Playful, confident, charming and flirtatious.
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+- Nakamura Tetsuo - father
+- Nakamura Tsumugi - mother
+- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister
+- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - brother (adopted)
+- [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - grandfather
 
 ## Background
 
@@ -33,43 +110,42 @@ sister’s hidden identity.
 Although she’s not related to Youko by blood, she also has a lot of Atlantean
 genes.
 
-## Personality
+## Speech Patterns
 
-Playful, confident, charming and flirtatious.
+### Voice Characteristics
 
-## Connections
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-- Nakamura Hiro - father
-- Nakamura Tsumugi - mother
-- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister
-- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - brother (adopted)
-- Nakamura Abe - grandfather
+### Verbal Tics and Expressions
 
-## Cybernetics
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
 
-- Arisaka DS-5000 data port behind her left ear
-- Arisaka HH-300 hair customizer, invisible, allows change of hair color
-- Arisaka DX-950 optical implants, invisible, allows change of eye color, and to act as a visual interface when connecting to computers
-- Arisaka WD-1000 watch implant in the left wrist
+### Dialogue Example
 
-## Visuals
+[EXAMPLE DIALOGUE]
 
-<div align="center">
-    <img src="./nakamura_aika_draft.png" alt="Nakamura Aika"/>
-</div>
+## Behabior Patterns
 
-<div align="center">
-    <img src="./nakamura_aika_closeup.png" alt="Nakamura Aika"/>
-</div>
+### Under Stress
 
-<div align="center">
-    <img src="./nakamura_aika_concept.png" alt="Nakamura Aika"/>
-</div>
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
 
-<div align="center">
-    <img src="./nakamura_aika_concept2.png" alt="Nakamura Aika"/>
-</div>
+### In Conflict
 
-<div align="center">
-    <img src="./nakamura_aika_concept3.png" alt="Nakamura Aika"/>
-</div>
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

@@ -4,16 +4,86 @@ status: draft
 
 # Dey'ra Ni'Vool
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: Dey'ra Ni'Vool
+- **Nickname(s)**: D, Princess
+- **Callsign**: [CALLSIGN OF THE CHARACTER, IF ANY]
+
+## Appearance
+
 - **Race**: noorean
 - **Gender**: female
 - **Age**: 19
 - **Hair**: blue, short
 - **Eyes**: violet
 - **Height**: 162 cm
-- **Affiliations**:
-  - Noorean Royal Family, princess, heir to the throne
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+- NRR-994 neural interface to control noorean vehicles
+
+### Visuals
+
+<p align="center">
+    <a href="./deyra_draft.png"><img src="./deyra_draft.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./deyra_closeup.png"><img src="./deyra_closeup.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./deyra_concept.png"><img src="./deyra_concept.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./deyra_concept2.png"><img src="./deyra_concept2.png" alt="Dey'ra Ni'Vool" width="400"></a>
+</p>
+
+## Affiliations
+
+- Noorean Royal Family, princess, heir to the throne
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+She’s typical noorean, proud and reserved, rarely involving herself too much
+with humans. She is also the scientist type, always looking for the scientific
+explanation of everything.
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+- Erena Ni'Vool - mother
+- Ter Ni'Vool - father
 
 ## Background
 
@@ -25,27 +95,42 @@ Noorea, and the still unanswered question of what’s the relation between human
 and nooreans, since the two races were supposed to have evolved separately in
 different parts of the galaxy, yet they mostly share the same DNA.
 
-## Personality
+## Speech Patterns
 
-She’s typical noorean, proud and reserved, rarely involving herself too much
-with humans. She is also the scientist type, always looking for the scientific
-explanation of everything.
+### Voice Characteristics
 
-## Connections
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-- Erena Ni'Vool - mother
-- Ter Ni'Vool - father
+### Verbal Tics and Expressions
 
-## Cybernetics
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
 
-- NRR-994 neural interface to control noorean vehicles
+### Dialogue Example
 
-## Visuals
+[EXAMPLE DIALOGUE]
 
-<div align="center">
-    <img src="./deyra_draft.png" alt="Dey'ra Ni'Vool"/>
-</div>
+## Behabior Patterns
 
-<div align="center">
-    <img src="./deyra_closeup.png" alt="Dey'ra Ni'Vool"/>
-</div>
+### Under Stress
+
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+
+### In Conflict
+
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

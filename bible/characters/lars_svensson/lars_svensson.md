@@ -4,16 +4,87 @@ status: draft
 
 # Lars Svensson
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: Lars Svensson
+- **Nickname(s)**: Bossman
+- **Callsign**: Claw One
+
+## Appearance
+
 - **Race**: human
 - **Gender**: male
 - **Age**: 42
 - **Hair**: dark blonde, short
 - **Eyes**: blue
 - **Height**: 227 cm
-- **Affiliations**:
-  - Deathclaw
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+- Arisaka MM-600 left arm replacement
+- Arisaka TS-700 targeting and night vision system as left eye
+- Arisaka RD-900 tactical augmentation suite
+- Federated MT Mark VII Marine tactical package to interface with NAU marine equipment
+- Federated MM Mari IX Marine medical implants to manage battlefield damage
+
+### Visuals
+
+<p align="center">
+    <a href="./svensson_draft.png"><img src="./svensson_draft.png" alt="Lars Svensson" width="400"></a>
+    <a href="./svensson_closeup.png"><img src="./svensson_closeup.png" alt="Lars Svensson" width="400"></a>
+    <a href="./svensson_concept.png"><img src="./svensson_concept.png" alt="Lars Svensson" width="400"></a>
+</p>
+
+## Affiliations
+
+- Deathclaw
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+A tough soldier and a strict but fair leader. The loss of his family affected
+him deeply, still causing nightmares for him.
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+- [David Anderson](../david_anderson/david_anderson.md) - friend
 
 ## Background
 
@@ -27,25 +98,42 @@ During the past ten years Svensson formed the elite mercenary group Deathclaw,
 and they often work for Anderson fighting the shadow assassins or protecting
 their targets, and also looking for Atlantean artifacts.
 
-## Personality
+## Speech Patterns
 
-A tough soldier and a strict but fair leader. The loss of his family affected
-him deeply, still causing nightmares for him.
+### Voice Characteristics
 
-## Connections
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-- [David Anderson](../david_anderson/david_anderson.md) - friend
+### Verbal Tics and Expressions
 
-## Cybernetics
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
 
-- Arisaka MM-600 left arm replacement
-- Arisaka TS-700 targeting and night vision system as left eye
-- Arisaka RD-900 tactical augmentation suite
-- Federated MT Mark VII Marine tactical package to interface with NAU marine equipment
-- Federated MM Mari IX Marine medical implants to manage battlefield damage
+### Dialogue Example
 
-## Visuals
+[EXAMPLE DIALOGUE]
 
-<div align="center">
-    <img src="./svensson_draft.png" alt="Lars Svensson"/>
-</div>
+## Behabior Patterns
+
+### Under Stress
+
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+
+### In Conflict
+
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

@@ -4,18 +4,84 @@ status: draft
 
 # David Anderson
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: David Anderson
+- **Nickname(s)**: [COMMON NICKNAMES OF THE CHARACTER]
+- **Callsign**: [CALLSIGN OF THE CHARACTER, IF ANY]
+
+## Appearance
+
 - **Race**: human
 - **Gender**: male
 - **Age**: 62
 - **Hair**: white, short
 - **Eyes**: brown
 - **Height**: 187 cm
-- **Affiliations**:
-  - European Union Navy
-  - European Union Special Forces
-  - Yamamoto Clan
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+- Arisaka TE-75 artificial eyes
+
+### Visuals
+
+<p align="center">
+    <a href="./david_anderson_draft.png"><img src="./david_anderson_draft.png" alt="David Anderson" width="400"></a>
+    <a href="./david_anderson_closeup.png"><img src="./david_anderson_closeup.png" alt="David Anderson" width="400"></a>
+</p>
+
+## Affiliations
+
+- European Union Navy
+- European Union Special Forces
+- Yamamoto Clan
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+He’s a mysterious figure, never revealing too much about himself, but he’s
+dedicated to complete his mission, and also to the wellbeing of his men.
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+- [Lars Svensson](../lars_svensson/lars_svensson.md) - friend
 
 ## Background
 
@@ -28,25 +94,42 @@ family as a bodyguard. But soon he received a new assignment from fleet admiral
 Yamamoto, and he moved to the frontier to coordinate the Yamamoto’s operations
 of collecting Atlantean relics.
 
-## Personality
+## Speech Patterns
 
-He’s a mysterious figure, never revealing too much about himself, but he’s
-dedicated to complete his mission, and also to the wellbeing of his men.
+### Voice Characteristics
 
-## Connections
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-- [Lars Svensson](../lars_svensson/lars_svensson.md) - friend
+### Verbal Tics and Expressions
 
-## Cybernetics
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
 
-- Arisaka TE-75 artificial eyes
+### Dialogue Example
 
-## Visuals
+[EXAMPLE DIALOGUE]
 
-<div align="center">
-    <img src="./david_anderson_draft.png" alt="David Anderson"/>
-</div>
+## Behabior Patterns
 
-<div align="center">
-    <img src="./david_anderson_closeup.png" alt="David Anderson"/>
-</div>
+### Under Stress
+
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+
+### In Conflict
+
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

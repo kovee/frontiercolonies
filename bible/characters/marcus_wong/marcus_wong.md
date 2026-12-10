@@ -4,17 +4,84 @@ status: draft
 
 # Marcus Wong
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: [CHARACTER NAME]
+- **Nickname(s)**: [COMMON NICKNAMES OF THE CHARACTER]
+- **Callsign**: [CALLSIGN OF THE CHARACTER, IF ANY]
+
+## Appearance
+
 - **Race**: builder
 - **Gender**: male
 - **Age**: older than the universe, but takes the form of a human in his early thirties
 - **Hair**: black, short
 - **Eyes**: dark brown
 - **Height**: 190 cm
-- **Affiliations**:
-  - The Builders
-  - Pink Unicorn
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+- Builder Power Armor
+
+### Visuals
+
+<p align="center">
+    <a href="./wong_draft.png"><img src="./wong_draft.png" alt="Marcus Wong" width="400"></a>
+    <a href="./wong_closeup.png"><img src="./wong_closeup.png" alt="Marcus Wong" width="400"></a>
+    <a href="./wong_concept.png"><img src="./wong_concept.png" alt="Marcus Wong" width="400"></a>
+</p>
+
+## Affiliations
+
+- The Builders
+- Pink Unicorn
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+- On the surface always playing the cynical, extravagant criminal.
+- His real personality is caring and warm.
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+- [Stephanie Falco](../stephanie_falco/stephanie_falco.md) - lover, wife
 
 ## Background
 
@@ -32,25 +99,42 @@ But in many sense, he’s different from average criminals. Many people on the
 frontier sees him as sort of a modern Robin Hood, helping out poor colonies
 against the megacorporations.
 
-## Personality
+## Speech Patterns
 
-- On the surface always playing the cynical, extravagant criminal.
-- His real personality is caring and warm.
+### Voice Characteristics
 
-## Connections
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-- Stephanie Falco - lover, wife
+### Verbal Tics and Expressions
 
-## Cybernetics
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
 
-- Builder Power Armor
+### Dialogue Example
 
-## Visuals
+[EXAMPLE DIALOGUE]
 
-<div align="center">
-    <img src="./wong_draft.png" alt="Marcus Wong"/>
-</div>
+## Behabior Patterns
 
-<div align="center">
-    <img src="./wong_closeup.png" alt="Marcus Wong"/>
-</div>
+### Under Stress
+
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+
+### In Conflict
+
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

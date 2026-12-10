@@ -4,16 +4,97 @@ status: draft
 
 # Freya Wilder
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: Freya Wilder
+- **Nickname(s)**: [COMMON NICKNAMES OF THE CHARACTER]
+- **Callsign**: Black Widow
+
+## Appearance
+
 - **Race**: human
 - **Gender**: female
 - **Age**: 25
 - **Hair**: indigo blue, long
 - **Eyes**: bright blue
 - **Height**: 175 cm
-- **Affiliations**:
-  - North Atlantic Union Navy - Special Forces, colonel
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+- Federated AT Mark IX targeting eye implants, allows interfacing with handheld weapons
+- Federated SX Mark II personal shield implant
+- Federated LR Mark X sniper rifle interface
+
+### Visuals
+
+<p align="center">
+    <a href="./freya_draft.png"><img src="./freya_draft.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_closeup.png"><img src="./freya_closeup.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept.png"><img src="./freya_concept.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept2.png"><img src="./freya_concept2.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept3.png"><img src="./freya_concept3.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept4.png"><img src="./freya_concept4.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept5.png"><img src="./freya_concept5.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept6.png"><img src="./freya_concept6.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept7.png"><img src="./freya_concept7.png" alt="Freya Wilder" width="400"></a>
+</p>
+
+## Affiliations
+
+- North Atlantic Union Navy - Special Forces, colonel
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+A cold and calculating person on the surface, surrounded by darkness, she has
+a good personality inside.
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - enemy, lover, husband
+- Michael Wilder - father
+- Diana Wilder - mother
+- Richard Dawenport - uncle
+- [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - sister-in-law
+- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister-in-law
+- Nakamura Abe - grandfather-in-law
 
 ## Background
 
@@ -37,49 +118,42 @@ for Atlantean relics and getting rid of everyone else doing the same.
 
 She’s in many sense identical to Shinsei, just a lot darker version of him.
 
-## Personality
+## Speech Patterns
 
-A cold and calculating person on the surface, surrounded by darkness, she has
-a good personality inside.
+### Voice Characteristics
 
-## Connections
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - enemy, lover, husband
-- Michael Wilder - father
-- Diana Wilder - mother
-- Richard Dawenport - uncle
-- [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - sister-in-law
-- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister-in-law
-- Nakamura Abe - grandfather-in-law
+### Verbal Tics and Expressions
 
-## Cybernetics
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
 
-- Federated AT Mark IX targeting eye implants, allows interfacing with handheld weapons
-- Federated SX Mark II personal shield implant
-- Federated LR Mark X sniper rifle interface
+### Dialogue Example
 
-## Visuals
+[EXAMPLE DIALOGUE]
 
-<div align="center">
-    <img src="./freya_draft.png" alt="Freya Wilder"/>
-</div>
+## Behabior Patterns
 
-<div align="center">
-    <img src="./freya_concept.png" alt="Freya Wilder"/>
-</div>
+### Under Stress
 
-<div align="center">
-    <img src="./freya_closeup.png" alt="Freya Wilder"/>
-</div>
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
 
-<div align="center">
-    <img src="./freya_concept2.png" alt="Freya Wilder"/>
-</div>
+### In Conflict
 
-<div align="center">
-    <img src="./freya_concept3.png" alt="Freya Wilder"/>
-</div>
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
-<div align="center">
-    <img src="./freya_concept4.png" alt="Freya Wilder"/>
-</div>
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

@@ -4,44 +4,127 @@ status: draft
 
 # Nakamura Abe
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: [CHARACTER NAME]
+- **Nickname(s)**: [COMMON NICKNAMES OF THE CHARACTER]
+- **Callsign**: [CALLSIGN OF THE CHARACTER, IF ANY]
+
+## Appearance
+
 - **Race**: human
 - **Gender**: male
 - **Age**: 89
 - **Hair**: bald
 - **Eyes**: brown
 - **Height**: 142 cm
-- **Affiliations**:
-  - Nakamura Clan
-  - Kuroi Ryu
 
-## Background
+### Physical Description
 
-Head of the Nakamura clan and the Nakamura Group. He is also a member of the
-Kuroi Ryu, the council ruling over the Shogunate.
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+[ANY CYBERNETIC IMPLATS THE CHARACTER HAS]
+
+### Visuals
+
+<p align="center">
+    <a href="./nakamura_abe_draft.png"><img src="./nakamura_abe_draft.png" alt="Nakamura Abe" width="400"></a>
+    <a href="./nakamura_abe_closeup.png"><img src="./nakamura_abe_closeup.png" alt="Nakamura Abe" width="400"></a>
+</p>
+
+## Affiliations
+  
+- Nakamura Clan
+- Kuroi Ryu
 
 ## Personality
 
 Although he spent most of his life as a businessman and politican, he retained
 his honor, and he values that highly.
 
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LSIT OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
 ## Connections
 
-- Nakamura Aika - granddaughter
-- Nakamura Youko - granddaughter
+- [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - granddaughter
+- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - granddaughter
 - Nakamura Tetsuo - son
 - Nakamura Tsumugi - daughter-in-law
-- Nakamura Shinsei - grandson (adopted)
+- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - grandson (adopted)
 
-## Cybernetics
+## Background
 
-- Arisaka BC-9000 business management implant suite
+Head of the Nakamura clan and the Nakamura Group. He is also a member of the
+Kuroi Ryu, the council ruling over the Shogunate.
 
-## Visuals
+## Speech Patterns
 
-<div align="center">
-    <img src="./nakamura_abe_draft.png" alt="Nakamura Abe"/>
-</div>
+### Voice Characteristics
 
-<div align="center">
-    <img src="./nakamura_abe_closeup.png" alt="Nakamura Abe"/>
-</div>
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
+
+### Verbal Tics and Expressions
+
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+
+### Dialogue Example
+
+[EXAMPLE DIALOGUE]
+
+## Behabior Patterns
+
+### Under Stress
+
+[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+
+### In Conflict
+
+[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESSES JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]
