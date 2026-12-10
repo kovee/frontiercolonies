@@ -52,6 +52,7 @@ status: draft
     <a href="./nakamura_aika_concept3.png"><img src="./nakamura_aika_concept3.png" alt="Nakamura Aika" width="400"></a>
     <a href="./nakamura_aika_concept4.png"><img src="./nakamura_aika_concept4.png" alt="Nakamura Aika" width="400"></a>
     <a href="./nakamura_aika_concept5.png"><img src="./nakamura_aika_concept5.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept6.png"><img src="./nakamura_aika_concept6.png" alt="Nakamura Aika" width="400"></a>
 </p>
 
 ## Affiliations
