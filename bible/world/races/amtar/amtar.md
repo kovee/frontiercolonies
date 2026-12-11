@@ -22,12 +22,12 @@ The amtar mind can’t stand fighting or violence. They respect all forms of
 life, and avoid taking it at all cost. But the environment made them tough
 warriors. Their military is one of the strongest in the Milky Way.
 
-Only a few amtar lives outside the empire. Almost all of them are merchants and
-scientist, and they never take another form than their insect like disguise.
+Only a few amtar live outside the empire. Almost all of them are merchants and
+scientists, and they never take another form than their insect like disguise.
 There are some others working for the amtar intelligence services. They take
 any form they must to complete their objectives.
 
-The usual lifespan of an amtar is around five hundred year.
+The usual lifespan of an amtar is around five hundred years.
 
 ## Visuals
 

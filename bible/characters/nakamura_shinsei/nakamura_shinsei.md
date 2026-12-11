@@ -31,7 +31,7 @@ Main protagonist
 
 ### Cybernetics
 
-- Full Altantean Knights of Atlantis organic implant suite, in dormant state at the beginning
+- Full Atlantean Knights of Atlantis organic implant suite, in dormant state at the beginning
 
 ### Visuals
 
@@ -62,7 +62,7 @@ Main protagonist
 
 ## Connections
 
-- [Freya Wilder](../freya_wilder/freya_wilder.md) - enemy, lover, husband
+- [Freya Wilder](../freya_wilder/freya_wilder.md) - enemy, lover, wife
 - [Stephanie Falco](../stephanie_falco/stephanie_falco.md) - love interest
 - Michael Wilder - father-in-law
 - Diana Wilder - mother-in-law
@@ -83,7 +83,7 @@ Main protagonist
 
 ### Dialogue Example
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 

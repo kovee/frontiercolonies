@@ -69,7 +69,7 @@ status: draft
 
 ### Flaws
 
-[LSIT OF FLAWS OF THE CHARACTER]
+[LIST OF FLAWS OF THE CHARACTER]
 
 ### Fears
 
@@ -95,8 +95,8 @@ they toy around with the races of the universe. He lives among humans since
 then, but he couldn’t really resist the nature of his race, so he lives as part
 of the underworld, controlling his criminal empire from the background.
 
-But in many sense, he’s different from average criminals. Many people on the
-frontier sees him as sort of a modern Robin Hood, helping out poor colonies
+But in many senses, he’s different from average criminals. Many people on the
+frontier see him as sort of a modern Robin Hood, helping out poor colonies
 against the megacorporations.
 
 ## Speech Patterns
@@ -111,25 +111,25 @@ against the megacorporations.
 
 - **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
 - **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
-- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
 ### Dialogue Example
 
 [EXAMPLE DIALOGUE]
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 
-[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
 ### In Conflict
 
-[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
 ### When Happy
 
-[HOW DOES THE CHARACTER EXPRESSES JOY]
+[HOW DOES THE CHARACTER EXPRESS JOY]
 
 ## Arc Potential
 

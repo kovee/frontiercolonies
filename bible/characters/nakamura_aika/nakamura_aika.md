@@ -53,6 +53,7 @@ status: draft
     <a href="./nakamura_aika_concept4.png"><img src="./nakamura_aika_concept4.png" alt="Nakamura Aika" width="400"></a>
     <a href="./nakamura_aika_concept5.png"><img src="./nakamura_aika_concept5.png" alt="Nakamura Aika" width="400"></a>
     <a href="./nakamura_aika_concept6.png"><img src="./nakamura_aika_concept6.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept7.png"><img src="./nakamura_aika_concept7.png" alt="Nakamura Aika" width="400"></a>
 </p>
 
 ## Affiliations
@@ -75,7 +76,7 @@ Playful, confident, charming and flirtatious.
 
 ### Flaws
 
-[LSIT OF FLAWS OF THE CHARACTER]
+[LIST OF FLAWS OF THE CHARACTER]
 
 ### Fears
 
@@ -104,7 +105,7 @@ singers of the Shogunate. But she also has a second identity: she is St4rf1sh,
 the most wanted hacker of the entire Shogunate, who can hack any computer
 system, just for fun.
 
-The bond between Aika and Youko were always strong, so the two girls remained
+The bond between Aika and Youko was always strong, so the two girls remained
 in contact even after Aika left the clan, but even Youko doesn’t know about her
 sister’s hidden identity.
 
@@ -123,25 +124,25 @@ genes.
 
 - **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
 - **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
-- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
 ### Dialogue Example
 
 [EXAMPLE DIALOGUE]
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 
-[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
 ### In Conflict
 
-[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
 ### When Happy
 
-[HOW DOES THE CHARACTER EXPRESSES JOY]
+[HOW DOES THE CHARACTER EXPRESS JOY]
 
 ## Arc Potential
 

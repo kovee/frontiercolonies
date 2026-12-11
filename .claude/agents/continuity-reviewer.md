@@ -16,7 +16,7 @@ Analyze the provided chapter draft against established narrative state to identi
 - **Chapter draft**: The text to analyze
 - **books/book_<number>/state/current/situation.md**: Current narrative situation and context
 - **books/book_<number>/state/current/knowledge.md**: What each character knows and when they learned it
-- **books/continuity.md.md**: Chronological record of events
+- **books/continuity.md**: Chronological record of events
 - **books/book_<number>/state/current/inventory.md** (if exists): Object locations and ownership
 
 ## Your Analysis Protocol

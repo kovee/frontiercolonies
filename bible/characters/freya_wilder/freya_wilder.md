@@ -53,6 +53,8 @@ status: draft
     <a href="./freya_concept5.png"><img src="./freya_concept5.png" alt="Freya Wilder" width="400"></a>
     <a href="./freya_concept6.png"><img src="./freya_concept6.png" alt="Freya Wilder" width="400"></a>
     <a href="./freya_concept7.png"><img src="./freya_concept7.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept8.png"><img src="./freya_concept8.png" alt="Freya Wilder" width="400"></a>
+    <a href="./freya_concept9.png"><img src="./freya_concept9.png" alt="Freya Wilder" width="400"></a>
 </p>
 
 ## Affiliations
@@ -76,7 +78,7 @@ a good personality inside.
 
 ### Flaws
 
-[LSIT OF FLAWS OF THE CHARACTER]
+[LIST OF FLAWS OF THE CHARACTER]
 
 ### Fears
 
@@ -116,7 +118,7 @@ Eternity. Soon after Dawenport recruited her into his own special group of
 shadow assassins, running the unofficial errands of the NAU, but mostly looking
 for Atlantean relics and getting rid of everyone else doing the same.
 
-She’s in many sense identical to Shinsei, just a lot darker version of him.
+She’s in many senses identical to Shinsei, just a lot darker version of him.
 
 ## Speech Patterns
 
@@ -130,25 +132,25 @@ She’s in many sense identical to Shinsei, just a lot darker version of him.
 
 - **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
 - **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
-- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
 ### Dialogue Example
 
 [EXAMPLE DIALOGUE]
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 
-[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
 ### In Conflict
 
-[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
 ### When Happy
 
-[HOW DOES THE CHARACTER EXPRESSES JOY]
+[HOW DOES THE CHARACTER EXPRESS JOY]
 
 ## Arc Potential
 

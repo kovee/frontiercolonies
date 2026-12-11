@@ -35,10 +35,10 @@ frontiercolonies/
 │   │   │   └── ...
 │   │   ├── state/              # TRANSIENT - versioned per chapter
 │   │   │   ├── current/        # Symlink to latest chapter state
-│   │   │   ├── chapter-NN      # Archieved states after each chapter
+│   │   │   ├── chapter-NN      # Archived states after each chapter
 │   │   │   └── templates/      # Various templates to use for state files
 │   │   ├── summaries/          # Per chapter summaries of book one
-│   │   │   ├── 01-<title>.md   # 150 world summary of chapter one
+│   │   │   ├── 01-<title>.md   # 150-word summary of chapter one
 │   │   │   └── ...   
 │   │   ├── outline.md          # Overall outline of book one.
 │   │   └── synopsis.md         # Story pitch and summary
@@ -57,4 +57,4 @@ frontiercolonies/
 
 ## Visual Style
 
-- Detailed visual style guide for content ceation is in the [visual style guide](bible/visual_style.md).
+- Detailed visual style guide for content creation is in the [visual style guide](bible/visual_style.md).

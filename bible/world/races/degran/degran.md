@@ -9,10 +9,10 @@ status: draft
 The degrans are small (around 60-70 cm in length), fishlike creatures born in
 the acidic oceans of a huge planet. Their physiology adapted to the strong
 gravity of the planet, so they are extremely sturdy. They can only live in
-acid. Oxygen means dead to them, so when leaving their homeworld, they always
+acid. Oxygen means death to them, so when leaving their homeworld, they always
 live in colonies or ships filled with acid. When entering other territories,
 they travel in a special personal transportation device filled with acid and
-equipped with various manipulation equipments and defensive systems.
+equipped with various manipulation equipment and defensive systems.
 
 They were only one of the eight intelligent races on their home planet, and
 they were the smallest and most fragile of all. But they fought with
@@ -23,7 +23,7 @@ extremely dangerous if they feel themselves threatened.
 
 This personality resulted in a number of wars with their neighbours.
 Most of them are claustrophobic, and they experience outbursts after spending
-around 10 minutes in small areas. That’s why everything they build are huge
+around 10 minutes in small areas. That’s why everything they build is huge
 and spacious.
 They almost never leave their empire, because that’s the only place they feel
 themselves comfortable. The small number of degrans found outside the Degran

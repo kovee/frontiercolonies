@@ -4,18 +4,81 @@ status: draft
 
 # Yamamoto Akira
 
+## Role
+
+[SHORT DESCRIPTION OF THE ROLE OF THE CHARACTER IN THE STORY]
+
+## Identity
+
+- **Full name**: Yamamoto Akira
+- **Nickname(s)**: [COMMON NICKNAMES OF THE CHARACTER]
+- **Callsign**: [CALLSIGN OF THE CHARACTER, IF ANY]
+
+## Appearance
+
 - **Race**: human
 - **Gender**: male
 - **Age**: 87
 - **Hair**: white
 - **Eyes**: grey
 - **Height**: 178 cm
-- **Affiliations**:
-  - Yamamoto Clan
-  - Kuroi Ryu
-  - Japanese Shogunate Imperial Guard
-  - Empire of the Rising Sun
-  - Orion Alliance
+
+### Physical Description
+
+[SHORT DESCRIPTION OF THE CHARACTER'S LOOK]
+
+### Distinctive Features
+
+[ANY DISTINCTIVE VISUAL FEATURES OF THE CHARACTER]
+
+### Typical Clothing
+
+[TYPICAL CLOTHING AND/OR OUTFITS THE CHARACTER WEARS]
+
+### Cybernetics
+
+none
+
+### Visuals
+
+<p align="center">
+    <a href="./yamamoto_akira_draft.png"><img src="./yamamoto_akira_draft.png" alt="Yamamoto Akira" width="400"></a>
+    <a href="./yamamoto_akira_closeup.png"><img src="./yamamoto_akira_closeup.png" alt="Yamamoto Akira" width="400"></a>
+</p>
+
+## Affiliations
+
+- Yamamoto Clan
+- Kuroi Ryu
+- Japanese Shogunate Imperial Guard
+- Empire of the Rising Sun
+- Orion Alliance
+
+## Personality
+
+### Core Traits
+
+[CORE TRAITS OF THE CHARACTER]
+
+### Strengths
+
+[LIST OF STRENGTHS OF THE CHARACTER]
+
+### Flaws
+
+[LIST OF FLAWS OF THE CHARACTER]
+
+### Fears
+
+[LIST OF FEARS OF THE CHARACTER]
+
+### Desires
+
+[LIST OF DESIRES OF THE CHARACTER]
+
+## Connections
+
+[LIST OF CLOSER CONNECTIONS TO OTHER CHARACTERS]
 
 ## Background
 
@@ -40,24 +103,42 @@ Shinsei’s banishment from the Shogunate. He wanted him to be working for
 Anderson, and also to be protected by him, so if he’s really an Atlantean and
 Dawenport learns about that, Anderson could protect him.
 
-## Personality
+## Speech Patterns
 
+### Voice Characteristics
 
+- **Tone**: [THE TONE OF THE CHARACTER'S VOICE, E.G. CONFIDENT, HESITANT, SARCASTIC, ETC]
+- **Register**: [OVERALL REGISTER OF THE CHARACTER'S VOICE, E.G. FORMAL, CASUAL, CHILDLIKE, ETC]
+- **Pace**: [PACE OF THE CHARACTER'S VOICE, E.G. QUICK, MEASURED, SLOW]
 
-## Connections
+### Verbal Tics and Expressions
 
+- **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
+- **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
+### Dialogue Example
 
-## Cybernetics
+[EXAMPLE DIALOGUE]
 
-none
+## Behavior Patterns
 
-## Visuals
+### Under Stress
 
-<div align="center">
-    <img src="./yamamoto_akira_draft.png" alt="Yamamoto Akira"/>
-</div>
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
-<div align="center">
-    <img src="./yamamoto_akira_closeup.png" alt="Yamamoto Akira"/>
-</div>
+### In Conflict
+
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+
+### When Happy
+
+[HOW DOES THE CHARACTER EXPRESS JOY]
+
+## Arc Potential
+
+[WHAT ARE THE GROWTH POTENTIALS FOR THE CHARACTER]
+
+## Notes
+
+[ADDITIONAL NOTES]

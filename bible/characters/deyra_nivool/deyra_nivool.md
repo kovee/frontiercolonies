@@ -46,6 +46,7 @@ status: draft
     <a href="./deyra_closeup.png"><img src="./deyra_closeup.png" alt="Dey'ra Ni'Vool" width="400"></a>
     <a href="./deyra_concept.png"><img src="./deyra_concept.png" alt="Dey'ra Ni'Vool" width="400"></a>
     <a href="./deyra_concept2.png"><img src="./deyra_concept2.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./deyra_concept3.png"><img src="./deyra_concept3.png" alt="Dey'ra Ni'Vool" width="400"></a>
 </p>
 
 ## Affiliations
@@ -70,7 +71,7 @@ explanation of everything.
 
 ### Flaws
 
-[LSIT OF FLAWS OF THE CHARACTER]
+[LIST OF FLAWS OF THE CHARACTER]
 
 ### Fears
 
@@ -107,25 +108,25 @@ different parts of the galaxy, yet they mostly share the same DNA.
 
 - **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
 - **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
-- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
 ### Dialogue Example
 
 [EXAMPLE DIALOGUE]
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 
-[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
 ### In Conflict
 
-[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
 ### When Happy
 
-[HOW DOES THE CHARACTER EXPRESSES JOY]
+[HOW DOES THE CHARACTER EXPRESS JOY]
 
 ## Arc Potential
 

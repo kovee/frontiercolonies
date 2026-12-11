@@ -41,7 +41,7 @@ status: draft
 - Arisaka TS-700 targeting and night vision system as left eye
 - Arisaka RD-900 tactical augmentation suite
 - Federated MT Mark VII Marine tactical package to interface with NAU marine equipment
-- Federated MM Mari IX Marine medical implants to manage battlefield damage
+- Federated MM Mark IX Marine medical implants to manage battlefield damage
 
 ### Visuals
 
@@ -72,7 +72,7 @@ him deeply, still causing nightmares for him.
 
 ### Flaws
 
-[LSIT OF FLAWS OF THE CHARACTER]
+[LIST OF FLAWS OF THE CHARACTER]
 
 ### Fears
 
@@ -110,25 +110,25 @@ their targets, and also looking for Atlantean artifacts.
 
 - **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
 - **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
-- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
 ### Dialogue Example
 
 [EXAMPLE DIALOGUE]
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 
-[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
 ### In Conflict
 
-[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
 ### When Happy
 
-[HOW DOES THE CHARACTER EXPRESSES JOY]
+[HOW DOES THE CHARACTER EXPRESS JOY]
 
 ## Arc Potential
 

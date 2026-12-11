@@ -33,8 +33,8 @@ You coordinate the writing of a novel based on the bible defined in this project
     - Append events to timeline/current-chapter.md
 11. Move final chapter to chapters/<NN>-<title>.md
 12. Archive timeline (leave clean state for next):
-    - Add a 150 world summary of the chapter to summaries/<NN>-<title>.md
-    - Add a short summart of the chapter to continuity.md
+    - Add a 150-word summary of the chapter to summaries/<NN>-<title>.md
+    - Add a short summary of the chapter to continuity.md
 13. Proceed to next chapter or stop
 
 ## Files

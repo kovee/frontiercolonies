@@ -17,7 +17,7 @@ planets, and also the first forms of life.
 
 But they miscalculated their capabilities. Shaping the entire universe was
 something that was beyond their power and led to the deterioration of their
-race, and about 5 billion years ago the race of Angels almost became extinct
+race, and about 5 billion years ago the race of Angels almost became extinct.
 The few surviving Angels decided to focus only on the survival of their race.
 
 Ever since then the Angels are living on a fleet of starships hiding beyond the
@@ -48,7 +48,7 @@ The end of the Atlantean Empire.
 
 ### BE.35
 
-After losing the war in Ukraine Russia finds itself severly weakened. With its
+After losing the war in Ukraine Russia finds itself severely weakened. With its
 military and economy in ruins, there is nothing that sustains the old system.
 Civil war breaks out.
 
@@ -58,7 +58,7 @@ created from China, Russia, North Korea, Belarus, Georgia, Armenia and Mongolia.
 
 ### BE.32
 
-To counter the increasting influence of the PRoGA in the Far East, Japan, Korea
+To counter the increasing influence of the PRoGA in the Far East, Japan, Korea
 Taiwan, the Philippines and Australia sign the treaty of Seoul, officially
 forming the Pacific Co-Prosperity Sphere.
 
@@ -70,7 +70,7 @@ NAU.
 ### BE.31
 
 While the cold war deepens between PRoGA and the NAU-PCPS alliance many
-Islamic counties gather at the First Teheran Summit and agree to join together
+Islamic countries gather at the First Teheran Summit and agree to join together
 and form the United Islamic Emirates creating another new great power in the
 Middle-East and North Africa.
 
@@ -83,12 +83,12 @@ align themselves with the PRoGA.
 
 The new power structure of Earth is basically settled at this point. The NAU
 and PCPS represents one of the main factions while the other major faction
-consists of the ProGA, UIE and the AR. The African Commonwealth and India stays
+consists of the PRoGA, UIE and the AR. The African Commonwealth and India stays
 mostly neutral.
 
 ### BE.30
 
-After the North Korean terrorist attacks on Seul the government of the Far
+After the North Korean terrorist attacks on Seoul the government of the Far
 Eastern Union is overthrown by the military, and the Japanese Shogunate is
 formed to concentrate government authority under military control.
 
@@ -106,7 +106,7 @@ million people and polluting the area for a long time.
 
 The PRoGA blamed the attack on the terrorist groups in Taiwan and attempted to
 invade the island while also preventing the rest of the Shogunate to join
-through diplomatic pressure, but the Sogunate treated the attack as declaration
+through diplomatic pressure, but the Shogunate treated the attack as declaration
 of war. Also due to an earlier defensive pact between the PCPS and the NAU the
 NAU also immediately declared war on the PRoGA, thus immediately opening a new
 front in Europe.
@@ -143,7 +143,7 @@ underground shelters.
 
 The leaders of the remaining countries sign the treaty that officially ends
 World War III. The treaty also contains plans for a cooperation between the
-nations to somehow escape the dying planet end evacuate the survivors to the
+nations to somehow escape the dying planet and evacuate the survivors to the
 Moon.
 
 ### BE.21
@@ -155,7 +155,7 @@ a spaceship that is capable to leave Earth and return safely.
 ### BE.10
 
 After someone breaks into the Japanese shelter the Japanese science team finds
-cruical data that helps them achieve the breakthrough needed to complete the
+crucial data that helps them achieve the breakthrough needed to complete the
 shield system that would be able to protect the Starlight when flying in the
 hostile atmosphere of Earth.
 
@@ -200,13 +200,13 @@ towards the Alpha Centauri system in hope of finding a habitable planet there.
 #### March
 
 The tension is constantly increasing between the fleet’s various nations
-leading to the Black Wednesday, when almost two hundread people die during the
+leading to the Black Wednesday, when almost two hundred people die during the
 riots that broke out because of a European police officer killing a Japanese
 worker.
 
 #### May
 
-**May 19:** Hostilites between the nations reach the point when the Japanese
+**May 19:** Hostilities between the nations reach the point when the Japanese
 Shogunate decides to leave the fleet and search for a new home on their own.
 
 **May 20:** Just after the separation the fleet is caught in an
@@ -240,7 +240,7 @@ EU explorers discover ancient shipwrecks in the England system.
 
 ### AE.463
 
-Japanese scientist discover a hypergate drifting at the edge of the Edo system.
+Japanese scientists discover a hypergate drifting at the edge of the Edo system.
 Despite constant studies they fail to activate the gate for centuries.
 
 ### AE.503
@@ -317,13 +317,13 @@ Alliance fleets. Despite the numerical advantage the humans have to retreat
 after suffering murderous losses. Alaska is captured by the Greys.
 
 **Jan 21:** After a small break the grey fleet continues to advance deeper into
-NAU territory. The Alliance fails to stop them and suffers murederous losses.
+NAU territory. The Alliance fails to stop them and suffers murderous losses.
 
 #### April
 
 One year after the first contact with the Greys they already control ten key
 NAU systems: Alaska, Delaware, South Carolina, Pennsylvania, Connecticut,
-Massachusetts, Vermont, Maine, Floria and Texas. A Grey fleet also breaks into
+Massachusetts, Vermont, Maine, Florida and Texas. A Grey fleet also breaks into
 South American and Caribbean territories capturing the Barbados, Grenada,
 Trinidad and Columbia systems.
 
@@ -351,13 +351,13 @@ gains them an extremely valuable ally for the upcoming centuries.
 
 The Shogunate discovers a second hypergate in the Aomori system. Exploring the
 ancient ruins of Aomori III they also find the activation codes for the gate
-and activate it. The Shogunate begins sending explorers to through the gate to
+and activate it. The Shogunate begins sending explorers through the gate to
 the Sapporo system and start charting the other side of the gate.
 
 #### February
 
 A Shogunate explorer discovers the human colonies. Although they stay hidden
-from the other nations they learn about the situtation and prepare to make
+from the other nations they learn about the situation and prepare to make
 contact with the Alliance.
 
 #### June
@@ -396,7 +396,7 @@ Shogunate technology.
 A joint Shogunate – PRoGA expeditionary fleet makes contact with the Degran
 Empire, and establishes a colony near the Degran border.
 
-### August
+#### August
 
 Seeing the rapid expansion of the human colony on the planet Miyamoto the
 distrustful degrans launch a preventive attack against the human fleet
@@ -411,7 +411,7 @@ year war.
 
 #### November
 
-After years of fighting the war is finally reaches a decision point when the
+After years of fighting the war finally reaches a decision point when the
 Alliance fleet loses the second battle of Miyamoto and has to agree to the
 degran cease fire, an agreement that won’t lead to a real peace treaty until
 the birth of the Orion Alliance.
@@ -422,7 +422,7 @@ the birth of the Orion Alliance.
 
 The Shogunate explorer SNS Tachikaze recovers an ancient escape pod in the
 Amakusa system. A human-like baby is found on board, who is taken in to be
-raised by the ships’s captain, Nakamura Tetsuo, who names the child Shinsei.
+raised by the ship’s captain, Nakamura Tetsuo, who names the child Shinsei.
 
 #### October
 
@@ -439,11 +439,11 @@ Academy.
 
 ### AE.2883
 
-#### Februrary
+#### February
 
 Nakamura Shinsei graduates from the Imperial Fleet Academy and returns to
 Tochigi, where, as the cost of his studies, he has to swear loyalty to the
-Miyama Clan ahd rejoin the Miyama Clan Navy as a retainer.
+Miyama Clan and rejoin the Miyama Clan Navy as a retainer.
 
 One day later the Miyama Ichigo launches his doomed rebellion against the
 Shogunate.
@@ -457,5 +457,5 @@ his retainers, Shinsei included are marked as ronin.
 
 Shinsei is a disgraced lieutenant of the Shogunate Navy, and captain of the
 corvette Shiratsuyu, but without a chance of further promotion. That's when he
-is suddenly transferred to the Imperial Guard and promoted to lieutenant 
+is suddenly transferred to the Imperial Guard and promoted to lieutenant
 commander.

@@ -86,7 +86,7 @@ Create the file `.work/chapter-XX-plan.md` (XX = chapter number with leading zer
 
 ## Output Language
 
-All your outputs must be written in **French**.
+All your outputs must be written in **English**.
 
 ## Final Verification
 

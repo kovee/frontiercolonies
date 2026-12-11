@@ -37,7 +37,7 @@ status: draft
 
 ### Cybernetics
 
-[ANY CYBERNETIC IMPLATS THE CHARACTER HAS]
+[ANY CYBERNETIC IMPLANTS THE CHARACTER HAS]
 
 ### Visuals
 
@@ -53,7 +53,7 @@ status: draft
 
 ## Personality
 
-Although he spent most of his life as a businessman and politican, he retained
+Although he spent most of his life as a businessman and politician, he retained
 his honor, and he values that highly.
 
 ### Core Traits
@@ -66,7 +66,7 @@ his honor, and he values that highly.
 
 ### Flaws
 
-[LSIT OF FLAWS OF THE CHARACTER]
+[LIST OF FLAWS OF THE CHARACTER]
 
 ### Fears
 
@@ -101,25 +101,25 @@ Kuroi Ryu, the council ruling over the Shogunate.
 
 - **Favorite expressions**: [FAVORITE EXPRESSIONS OF THE CHARACTER]
 - **Interjections**: [COMMON INTERJECTION PATTERNS USED BY THE CHARACTER]
-- **Filler worlds**: [COMMON FILLER WORLDS USED BY THE CHARACTER]
+- **Filler words**: [COMMON FILLER WORDS USED BY THE CHARACTER]
 
 ### Dialogue Example
 
 [EXAMPLE DIALOGUE]
 
-## Behabior Patterns
+## Behavior Patterns
 
 ### Under Stress
 
-[HOW DOES THE CHARACTE BEHAVE WHEN UNDER STRESS]
+[HOW DOES THE CHARACTER BEHAVE WHEN UNDER STRESS]
 
 ### In Conflict
 
-[HOW DOES THE CHARACTE BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
+[HOW DOES THE CHARACTER BEHAVE WHEN IN CONFLICT WITH ANOTHER CHARACTER, HOW HE/SHE HANDLES DISAGREEMENTS]
 
 ### When Happy
 
-[HOW DOES THE CHARACTER EXPRESSES JOY]
+[HOW DOES THE CHARACTER EXPRESS JOY]
 
 ## Arc Potential
 
