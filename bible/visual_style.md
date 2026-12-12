@@ -3,6 +3,7 @@
 ## Global Visual Standard
 
 - Modern sci-fi anime, visibly rooted in 1980s–1990s science-fiction anime and mecha aesthetics.
+  - Examples: Macross, Bubblegum Crisis, Akira, Patlabor
 - Clean, sharp linework; detailed forms and materials; strong silhouettes; polished cel-shading / painterly anime finish.
 - Cinematic lighting, controlled highlights, readable shadows, and strong visual hierarchy.
 - Science-fiction / space-opera setting language where appropriate: starships, stations, advanced technology, futuristic military design, and alien environments.

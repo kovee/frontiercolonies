@@ -89,11 +89,12 @@ He’s the leader of the criminal organization Pink Unicorn. An always cynical,
 extravagant criminal, appearing to be a man in his thirties.
 
 His real identity is something totally different however. He’s a member of the
-builder race, one of the most ancient races of the universe. He abandoned his
-place within his own race hundreds of years ago when he got fed up with the way
-they toy around with the races of the universe. He lives among humans since
-then, but he couldn’t really resist the nature of his race, so he lives as part
-of the underworld, controlling his criminal empire from the background.
+builder race, the ancient entities responsible for creating the universe. He
+abandoned his place within his own race hundreds of years ago when he got fed
+up with the way they toy around with the races of the universe. He lives among
+humans since then, but he couldn’t really resist the nature of his race, so he
+lives as part of the underworld, controlling his criminal empire from the
+background.
 
 But in many senses, he’s different from average criminals. Many people on the
 frontier see him as sort of a modern Robin Hood, helping out poor colonies

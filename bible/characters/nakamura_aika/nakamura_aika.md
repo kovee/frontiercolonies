@@ -54,6 +54,7 @@ status: draft
     <a href="./nakamura_aika_concept5.png"><img src="./nakamura_aika_concept5.png" alt="Nakamura Aika" width="400"></a>
     <a href="./nakamura_aika_concept6.png"><img src="./nakamura_aika_concept6.png" alt="Nakamura Aika" width="400"></a>
     <a href="./nakamura_aika_concept7.png"><img src="./nakamura_aika_concept7.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./nakamura_aika_concept8.png"><img src="./nakamura_aika_concept8.png" alt="Nakamura Aika" width="400"></a>
 </p>
 
 ## Affiliations
@@ -109,7 +110,7 @@ The bond between Aika and Youko was always strong, so the two girls remained
 in contact even after Aika left the clan, but even Youko doesn’t know about her
 sister’s hidden identity.
 
-Although she’s not related to Youko by blood, she also has a lot of Atlantean
+Although she’s not related to Shinsei by blood, she also has a lot of Atlantean
 genes.
 
 ## Speech Patterns

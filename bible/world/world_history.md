@@ -2,7 +2,7 @@
 
 ## Creation of the Universe
 
-About 13.8 billion years ago the Founders created the universe to serve as the
+About 13.8 billion years ago the Builders created the universe to serve as the
 place for their ultimate game of ascension.
 
 ## Angel's Era
@@ -88,13 +88,13 @@ mostly neutral.
 
 ### BE.30
 
-After the North Korean terrorist attacks on Seoul the government of the Far
-Eastern Union is overthrown by the military, and the Japanese Shogunate is
-formed to concentrate government authority under military control.
+After the North Korean terrorist attacks on Seoul the government of the PCPS
+is overthrown by the military, and the Japanese Shogunate is formed to
+concentrate government authority under military control.
 
 ### BE.26 (AD 2012)
 
-Even though Taiwan joined the PCPS right when it formed in 2023 the PRoGA never
+Even though Taiwan joined the PCPS right when it formed the PRoGA never
 officially acknowledged it as an independent country and kept the historical
 claim of China to the island, however they never attempted to annex the island
 until February.
@@ -149,7 +149,7 @@ Moon.
 ### BE.21
 
 Project Starlight officially begins in cooperation between the Japanese
-Shogunate, the North American Union and the European Union. A goal is to build
+Shogunate, the North Atlantic Union and the PRoGA. A goal is to build
 a spaceship that is capable to leave Earth and return safely.
 
 ### BE.10
@@ -221,9 +221,6 @@ system.
 
 #### June
 
-**Jun 2:** The first European expedition lands in Planet London in the England
-system.
-
 **Jun 5:** Neo-Tokyo is founded on Mirai. The city will be the new capital of
 the Japanese Shogunate in the coming centuries.
 
@@ -233,10 +230,6 @@ the Japanese Shogunate in the coming centuries.
 
 The Japanese colony is growing constantly. Explorers discover ancient ruins on
 Mirai.
-
-#### March
-
-EU explorers discover ancient shipwrecks in the England system.
 
 ### AE.463
 
@@ -251,17 +244,17 @@ systems.
 
 ### AE.555
 
-The first successful European hyperspace jump experiments.
+The first successful NAU hyperspace jump experiments.
 
 ### AE.564
 
-An EU explorer makes contact with the NAU colony in the Virginia system.
+A NAU explorer makes contact with the PRoGA colony in the Heinan system.
 
 ## Alliance Era
 
 ### AE.565
 
-Leaders of the EU and the NAU sign the Treaty of Washington renewing the old
+Leaders of the PRoGA and the NAU sign the Treaty of Washington renewing the old
 alliance between the two countries.
 
 ### AE.615
@@ -324,8 +317,8 @@ NAU territory. The Alliance fails to stop them and suffers murderous losses.
 One year after the first contact with the Greys they already control ten key
 NAU systems: Alaska, Delaware, South Carolina, Pennsylvania, Connecticut,
 Massachusetts, Vermont, Maine, Florida and Texas. A Grey fleet also breaks into
-South American and Caribbean territories capturing the Barbados, Grenada,
-Trinidad and Columbia systems.
+Amazonian and Caribbean territories capturing the Barbados, Grenada,
+Trinidad and Colombia systems.
 
 At the same time an NAU explorer makes contact with another race, the Nooreans,
 who are at war with the Greys for centuries and are surprisingly similar to the
@@ -416,7 +409,7 @@ Alliance fleet loses the second battle of Miyamoto and has to agree to the
 degran cease fire, an agreement that won’t lead to a real peace treaty until
 the birth of the Orion Alliance.
 
-### AE.2864
+### AE.2873
 
 #### February
 
@@ -437,7 +430,7 @@ At the age of 15, to escape the orphanage, Shinsei joins the Miyama Clan Navy.
 His talents as a tactician are discovered and he is sent to the Imperial Fleet
 Academy.
 
-### AE.2883
+### AE.2890
 
 #### February
 
@@ -453,7 +446,7 @@ Shogunate.
 The last remnants of Miyama's forces surrender. Miyama Ichigo is executed and
 his retainers, Shinsei included are marked as ronin.
 
-### AE.2893
+### AE.2893 (starting point of the books)
 
 Shinsei is a disgraced lieutenant of the Shogunate Navy, and captain of the
 corvette Shiratsuyu, but without a chance of further promotion. That's when he

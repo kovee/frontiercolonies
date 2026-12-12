@@ -78,7 +78,10 @@ none
 
 ## Connections
 
-[LIST OF CLOSER CONNECTIONS TO OTHER CHARACTERS]
+- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - goddaughter
+- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - protege
+- [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - friend
+- Takeda Hiromatsu
 
 ## Background
 

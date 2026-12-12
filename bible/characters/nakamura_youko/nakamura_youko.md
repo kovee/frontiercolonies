@@ -86,7 +86,7 @@ status: draft
 - Nakamura Tsumugi - mother
 - [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - sister
 - [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - love interest, brother (adopted)
-- Nakamura Abe - grandfather
+- [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - grandfather
 
 ## Background
 

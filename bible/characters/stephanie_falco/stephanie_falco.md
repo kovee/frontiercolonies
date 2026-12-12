@@ -51,6 +51,7 @@ status: draft
     <a href="./falco_concept4.png"><img src="./falco_concept4.png" alt="Stephanie Falco" width="400"></a>
     <a href="./falco_concept5.png"><img src="./falco_concept5.png" alt="Stephanie Falco" width="400"></a>
     <a href="./falco_concept6.png"><img src="./falco_concept6.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./falco_concept7.png"><img src="./falco_concept7.png" alt="Stephanie Falco" width="400"></a>
 </p>
 
 ## Affiliations
@@ -90,6 +91,7 @@ status: draft
 - [Marcus Wong](../marcus_wong/marcus_wong.md) - lover, husband
 - Ainia Et Deira - mother
 - Pierre Falco - father (adopted)
+- [David Anderson](../david_anderson/david_anderson.md) - boss, mentor
 
 ## Background
 

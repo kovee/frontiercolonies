@@ -88,7 +88,8 @@ him deeply, still causing nightmares for him.
 
 ## Background
 
-A former marine sergeant from the NAU, a huge, bald man in his early forties.
+A former marine sergeant from the NAU, a huge man with viking ancestors in his
+early forties.
 
 After losing his family during an attack by the shadow assassins he left the
 NAU Marine Corps to find revenge. He almost died in the process, losing one of

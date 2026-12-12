@@ -14,7 +14,7 @@ want.
 In reality all other races know the amtars as small, insect like creatures.
 In their true form, they are two meter high energy spheres. Their color varies
 as they age. At birth their color is deep red, and when they die, it is dark
-blue. There is a small, bright blue group. They are the undead leaders of the
+blue. There is a small, bright blue group. They are the immortal leaders of the
 race. There are only a few dozens of them, most of them living for millions of
 years. They form the senate that leads the Amtar Empire.
 

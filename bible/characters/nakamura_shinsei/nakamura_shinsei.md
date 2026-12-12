@@ -16,9 +16,9 @@ Main protagonist
 
 ## Appearance
 
-- **Race**: human (angel)
+- **Race**: atlantean
 - **Gender**: male
-- **Age**: 27
+- **Age**: 20
 - **Hair**: dark blue, short
 - **Eyes**: blue
 - **Height**: 185 cm

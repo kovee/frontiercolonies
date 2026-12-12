@@ -96,7 +96,7 @@ a good personality inside.
 - Richard Dawenport - uncle
 - [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - sister-in-law
 - [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister-in-law
-- Nakamura Abe - grandfather-in-law
+- [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - grandfather-in-law
 
 ## Background
 

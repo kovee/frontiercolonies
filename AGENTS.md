@@ -21,12 +21,16 @@ frontiercolonies/
 │   │   ├── character_name/     # Character directory for all character related documents and images
 │   │   └── .../                # Additional character directories
 │   ├── world/                  # Guide to the Frontier Colonies universe
+│   │   ├── bestiarium          # Directory of monsters and other animals in the Frontier Colonies universe
 │   │   ├── empires/            # Directory of empires in the Frontier Colonies universe
+│   │   ├── locations/          # Directory of important locations in the Frontier Colonies universe
 │   │   ├── races/              # Directory of races in the Frontier Colonies universe
+│   │   ├── organizations/      # Directory of organizations in the Frontier Colonies universe
 │   │   └── technology/         # Directory of technology related articles in the Frontier Colonies universe
-│   ├── narrative-structure.md  # Narrative structure patterns
-│   ├── narrative-style.md      # Writing style rules for books
-│   ├── visual-style.md         # Visual style rules for concept art
+│   │   └── vehicles/           # Directory of important vehicles in the Frontier Colonies universe
+│   ├── narrative_structure.md  # Narrative structure patterns
+│   ├── narrative_style.md      # Writing style rules for books
+│   ├── visual_style.md         # Visual style rules for concept art
 │   └── CLAUDE.md               # Claude configuration
 ├── books/                      # Books set in the Frontier Colonies universe
 │   ├── book_one/               # Manuscript of book one.
