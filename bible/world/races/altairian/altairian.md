@@ -31,5 +31,5 @@ doubled by cyber-technology.
 ## Visuals
 
 <div align="center">
-    <img src="./altairian-concept.png" alt="Altairian"/>
+    <img src="./images/altairian-concept.png" alt="Altairian"/>
 </div>

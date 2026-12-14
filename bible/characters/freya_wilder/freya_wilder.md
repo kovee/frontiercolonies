@@ -44,17 +44,20 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./freya_draft.png"><img src="./freya_draft.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_closeup.png"><img src="./freya_closeup.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept.png"><img src="./freya_concept.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept2.png"><img src="./freya_concept2.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept3.png"><img src="./freya_concept3.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept4.png"><img src="./freya_concept4.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept5.png"><img src="./freya_concept5.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept6.png"><img src="./freya_concept6.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept7.png"><img src="./freya_concept7.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept8.png"><img src="./freya_concept8.png" alt="Freya Wilder" width="400"></a>
-    <a href="./freya_concept9.png"><img src="./freya_concept9.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_draft.png"><img src="./images/freya_draft.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_closeup.png"><img src="./images/freya_closeup.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept.png"><img src="./images/freya_concept.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept2.png"><img src="./images/freya_concept2.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept3.png"><img src="./images/freya_concept3.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept4.png"><img src="./images/freya_concept4.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept5.png"><img src="./images/freya_concept5.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept6.png"><img src="./images/freya_concept6.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept7.png"><img src="./images/freya_concept7.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept8.png"><img src="./images/freya_concept8.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept9.png"><img src="./images/freya_concept9.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept10.png"><img src="./images/freya_concept10.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept11.png"><img src="./images/freya_concept11.png" alt="Freya Wilder" width="400"></a>
+    <a href="./images/freya_concept12.png"><img src="./images/freya_concept12.png" alt="Freya Wilder" width="400"></a>
 </p>
 
 ## Affiliations

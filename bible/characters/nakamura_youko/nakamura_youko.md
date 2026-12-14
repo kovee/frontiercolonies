@@ -43,12 +43,12 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./nakamura_youko_draft.png"><img src="./nakamura_youko_draft.png" alt="Nakamura Youko" width="400"></a>
-    <a href="./nakamura_youko_closeup.png"><img src="./nakamura_youko_closeup.png" alt="Nakamura Youko" width="400"></a>
-    <a href="./nakamura_youko_civilian.png"><img src="./nakamura_youko_civilian.png" alt="Nakamura Youko" width="400"></a>
-    <a href="./nakamura_youko_civilian2.png"><img src="./nakamura_youko_civilian2.png" alt="Nakamura Youko" width="400"></a>
-    <a href="./nakamura_youko_civilian3.png"><img src="./nakamura_youko_civilian3.png" alt="Nakamura Youko" width="400"></a>
-    <a href="./nakamura_youko_civilian4.png"><img src="./nakamura_youko_civilian4.png" alt="Nakamura Youko" width="400"></a>
+    <a href="./images/nakamura_youko_draft.png"><img src="./images/nakamura_youko_draft.png" alt="Nakamura Youko" width="400"></a>
+    <a href="./images/nakamura_youko_closeup.png"><img src="./images/nakamura_youko_closeup.png" alt="Nakamura Youko" width="400"></a>
+    <a href="./images/nakamura_youko_civilian.png"><img src="./images/nakamura_youko_civilian.png" alt="Nakamura Youko" width="400"></a>
+    <a href="./images/nakamura_youko_civilian2.png"><img src="./images/nakamura_youko_civilian2.png" alt="Nakamura Youko" width="400"></a>
+    <a href="./images/nakamura_youko_civilian3.png"><img src="./images/nakamura_youko_civilian3.png" alt="Nakamura Youko" width="400"></a>
+    <a href="./images/nakamura_youko_civilian4.png"><img src="./images/nakamura_youko_civilian4.png" alt="Nakamura Youko" width="400"></a>
 </p>
 
 ## Affiliations

@@ -42,16 +42,16 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./falco_draft.png"><img src="./falco_draft.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_closeup.png"><img src="./falco_closeup.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept_balcony.png"><img src="./falco_concept_balcony.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept.png"><img src="./falco_concept.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept2.png"><img src="./falco_concept2.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept3.png"><img src="./falco_concept3.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept4.png"><img src="./falco_concept4.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept5.png"><img src="./falco_concept5.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept6.png"><img src="./falco_concept6.png" alt="Stephanie Falco" width="400"></a>
-    <a href="./falco_concept7.png"><img src="./falco_concept7.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_draft.png"><img src="./images/falco_draft.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_closeup.png"><img src="./images/falco_closeup.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept_balcony.png"><img src="./images/falco_concept_balcony.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept.png"><img src="./images/falco_concept.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept2.png"><img src="./images/falco_concept2.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept3.png"><img src="./images/falco_concept3.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept4.png"><img src="./images/falco_concept4.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept5.png"><img src="./images/falco_concept5.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept6.png"><img src="./images/falco_concept6.png" alt="Stephanie Falco" width="400"></a>
+    <a href="./images/falco_concept7.png"><img src="./images/falco_concept7.png" alt="Stephanie Falco" width="400"></a>
 </p>
 
 ## Affiliations

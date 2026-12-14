@@ -9,5 +9,5 @@ status: draft
 ## Visuals
 
 <div align="center">
-    <img src="./grey_concept.png" alt="Grey"/>
+    <img src="./images/grey_concept.png" alt="Grey"/>
 </div>

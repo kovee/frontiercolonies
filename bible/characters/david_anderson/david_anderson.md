@@ -42,8 +42,8 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./david_anderson_draft.png"><img src="./david_anderson_draft.png" alt="David Anderson" width="400"></a>
-    <a href="./david_anderson_closeup.png"><img src="./david_anderson_closeup.png" alt="David Anderson" width="400"></a>
+    <a href="./images/david_anderson_draft.png"><img src="./images/david_anderson_draft.png" alt="David Anderson" width="400"></a>
+    <a href="./images/david_anderson_closeup.png"><img src="./images/david_anderson_closeup.png" alt="David Anderson" width="400"></a>
 </p>
 
 ## Affiliations

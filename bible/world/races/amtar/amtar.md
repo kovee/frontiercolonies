@@ -32,5 +32,5 @@ The usual lifespan of an amtar is around five hundred years.
 ## Visuals
 
 <div align="center">
-    <img src="./amtar_concept.png" alt="Amtar"/>
+    <img src="./images/amtar_concept.png" alt="Amtar"/>
 </div>

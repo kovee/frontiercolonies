@@ -134,7 +134,7 @@ that technically wiped out all life on the surface. Only few people survived in
 underground shelters.
 
 <div align="center">
-    <img src="./earth_before_ww3.png" alt="Earth Before World War III"/>
+    <img src="./images/earth_before_ww3.png" alt="Earth Before World War III"/>
 </div>
 
 ### BE.25

@@ -42,8 +42,8 @@ Tall and muscular white male with a cruel face. Usually dresses in business suit
 ### Visuals
 
 <p align="center">
-    <a href="./richard_dawenport_draft.png"><img src="./richard_dawenport_draft.png" alt="Richard Dawenport" width="400"></a>
-    <a href="./richard_dawenport_closeup.png"><img src="./richard_dawenport_closeup.png" alt="Richard Dawenport" width="400"></a>
+    <a href="./images/richard_dawenport_draft.png"><img src="./images/richard_dawenport_draft.png" alt="Richard Dawenport" width="400"></a>
+    <a href="./images/richard_dawenport_closeup.png"><img src="./images/richard_dawenport_closeup.png" alt="Richard Dawenport" width="400"></a>
 </p>
 
 ## Affiliations

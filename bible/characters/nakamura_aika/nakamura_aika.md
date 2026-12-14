@@ -45,16 +45,16 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./nakamura_aika_draft.png"><img src="./nakamura_aika_draft.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_closeup.png"><img src="./nakamura_aika_closeup.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept.png"><img src="./nakamura_aika_concept.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept2.png"><img src="./nakamura_aika_concept2.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept3.png"><img src="./nakamura_aika_concept3.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept4.png"><img src="./nakamura_aika_concept4.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept5.png"><img src="./nakamura_aika_concept5.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept6.png"><img src="./nakamura_aika_concept6.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept7.png"><img src="./nakamura_aika_concept7.png" alt="Nakamura Aika" width="400"></a>
-    <a href="./nakamura_aika_concept8.png"><img src="./nakamura_aika_concept8.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_draft.png"><img src="./images/nakamura_aika_draft.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_closeup.png"><img src="./images/nakamura_aika_closeup.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept.png"><img src="./images/nakamura_aika_concept.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept2.png"><img src="./images/nakamura_aika_concept2.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept3.png"><img src="./images/nakamura_aika_concept3.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept4.png"><img src="./images/nakamura_aika_concept4.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept5.png"><img src="./images/nakamura_aika_concept5.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept6.png"><img src="./images/nakamura_aika_concept6.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept7.png"><img src="./images/nakamura_aika_concept7.png" alt="Nakamura Aika" width="400"></a>
+    <a href="./images/nakamura_aika_concept8.png"><img src="./images/nakamura_aika_concept8.png" alt="Nakamura Aika" width="400"></a>
 </p>
 
 ## Affiliations

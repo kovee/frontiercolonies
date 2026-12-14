@@ -34,5 +34,5 @@ Their usual lifespan is around 120 years.
 ## Visuals
 
 <div align="center">
-    <img src="./degran_concept.png" alt="Degran"/>
+    <img src="./images/degran_concept.png" alt="Degran"/>
 </div>

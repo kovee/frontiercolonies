@@ -42,8 +42,8 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./nakamura_abe_draft.png"><img src="./nakamura_abe_draft.png" alt="Nakamura Abe" width="400"></a>
-    <a href="./nakamura_abe_closeup.png"><img src="./nakamura_abe_closeup.png" alt="Nakamura Abe" width="400"></a>
+    <a href="./images/nakamura_abe_draft.png"><img src="./images/nakamura_abe_draft.png" alt="Nakamura Abe" width="400"></a>
+    <a href="./images/nakamura_abe_closeup.png"><img src="./images/nakamura_abe_closeup.png" alt="Nakamura Abe" width="400"></a>
 </p>
 
 ## Affiliations

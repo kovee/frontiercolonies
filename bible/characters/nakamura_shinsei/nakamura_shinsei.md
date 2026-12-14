@@ -36,9 +36,9 @@ Main protagonist
 ### Visuals
 
 <p align="center">
-    <a href="./nakamura_shinsei_draft.png"><img src="./nakamura_shinsei_draft.png" alt="Nakamura Shinsei" width="400"></a>
-    <a href="./nakamura_shinsei_concept.png"><img src="./nakamura_shinsei_concept.png" alt="Nakamura Shinsei" width="400"></a>
-    <a href="./nakamura_shinsei_closeup.png"><img src="./nakamura_shinsei_closeup.png" alt="Nakamura Shinsei" width="400"></a>
+    <a href="./images/nakamura_shinsei_draft.png"><img src="./images/nakamura_shinsei_draft.png" alt="Nakamura Shinsei" width="400"></a>
+    <a href="./images/nakamura_shinsei_concept.png"><img src="./images/nakamura_shinsei_concept.png" alt="Nakamura Shinsei" width="400"></a>
+    <a href="./images/nakamura_shinsei_closeup.png"><img src="./images/nakamura_shinsei_closeup.png" alt="Nakamura Shinsei" width="400"></a>
 </p>
 
 ## Affiliations

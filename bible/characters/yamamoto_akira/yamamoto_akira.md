@@ -42,8 +42,8 @@ none
 ### Visuals
 
 <p align="center">
-    <a href="./yamamoto_akira_draft.png"><img src="./yamamoto_akira_draft.png" alt="Yamamoto Akira" width="400"></a>
-    <a href="./yamamoto_akira_closeup.png"><img src="./yamamoto_akira_closeup.png" alt="Yamamoto Akira" width="400"></a>
+    <a href="./images/yamamoto_akira_draft.png"><img src="./images/yamamoto_akira_draft.png" alt="Yamamoto Akira" width="400"></a>
+    <a href="./images/yamamoto_akira_closeup.png"><img src="./images/yamamoto_akira_closeup.png" alt="Yamamoto Akira" width="400"></a>
 </p>
 
 ## Affiliations

@@ -23,6 +23,11 @@
 
 Standard, casual
 
+### Language
+
+- US english
+- Use slang and phrases appropriate for a character based on its origin.
+
 ### Era-appropriate language
 
 - Target era: futuristic sci-fi, set ~3000 years from present times

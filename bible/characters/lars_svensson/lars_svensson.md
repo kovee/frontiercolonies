@@ -46,9 +46,9 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./svensson_draft.png"><img src="./svensson_draft.png" alt="Lars Svensson" width="400"></a>
-    <a href="./svensson_closeup.png"><img src="./svensson_closeup.png" alt="Lars Svensson" width="400"></a>
-    <a href="./svensson_concept.png"><img src="./svensson_concept.png" alt="Lars Svensson" width="400"></a>
+    <a href="./images/svensson_draft.png"><img src="./images/svensson_draft.png" alt="Lars Svensson" width="400"></a>
+    <a href="./images/svensson_closeup.png"><img src="./images/svensson_closeup.png" alt="Lars Svensson" width="400"></a>
+    <a href="./images/svensson_concept.png"><img src="./images/svensson_concept.png" alt="Lars Svensson" width="400"></a>
 </p>
 
 ## Affiliations

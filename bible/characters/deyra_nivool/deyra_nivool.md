@@ -42,11 +42,11 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./deyra_draft.png"><img src="./deyra_draft.png" alt="Dey'ra Ni'Vool" width="400"></a>
-    <a href="./deyra_closeup.png"><img src="./deyra_closeup.png" alt="Dey'ra Ni'Vool" width="400"></a>
-    <a href="./deyra_concept.png"><img src="./deyra_concept.png" alt="Dey'ra Ni'Vool" width="400"></a>
-    <a href="./deyra_concept2.png"><img src="./deyra_concept2.png" alt="Dey'ra Ni'Vool" width="400"></a>
-    <a href="./deyra_concept3.png"><img src="./deyra_concept3.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./images/deyra_draft.png"><img src="./images/deyra_draft.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./images/deyra_closeup.png"><img src="./images/deyra_closeup.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./images/deyra_concept.png"><img src="./images/deyra_concept.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./images/deyra_concept2.png"><img src="./images/deyra_concept2.png" alt="Dey'ra Ni'Vool" width="400"></a>
+    <a href="./images/deyra_concept3.png"><img src="./images/deyra_concept3.png" alt="Dey'ra Ni'Vool" width="400"></a>
 </p>
 
 ## Affiliations

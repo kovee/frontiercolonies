@@ -42,9 +42,9 @@ status: draft
 ### Visuals
 
 <p align="center">
-    <a href="./wong_draft.png"><img src="./wong_draft.png" alt="Marcus Wong" width="400"></a>
-    <a href="./wong_closeup.png"><img src="./wong_closeup.png" alt="Marcus Wong" width="400"></a>
-    <a href="./wong_concept.png"><img src="./wong_concept.png" alt="Marcus Wong" width="400"></a>
+    <a href="./images/wong_draft.png"><img src="./images/wong_draft.png" alt="Marcus Wong" width="400"></a>
+    <a href="./images/wong_closeup.png"><img src="./images/wong_closeup.png" alt="Marcus Wong" width="400"></a>
+    <a href="./images/wong_concept.png"><img src="./images/wong_concept.png" alt="Marcus Wong" width="400"></a>
 </p>
 
 ## Affiliations
