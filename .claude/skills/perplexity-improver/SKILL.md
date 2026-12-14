@@ -10,13 +10,13 @@ Reduce AI-detectable patterns in chapters by rewriting low-perplexity sentences 
 ## Quick Start
 
 ```text
-/perplexity-improver story/chapters/chapitre-05.md
+/perplexity-improver books/book_one/chapters/01-introduction.md
 ```
 
 Multiple chapters can be analyzed in one run:
 
 ```text
-/perplexity-improver story/chapters/chapitre-01.md story/chapters/chapitre-02.md
+/perplexity-improver books/book_one/chapters/01-introduction.md books/book_one/chapters/02-falling.md
 ```
 
 ## Performance Warning

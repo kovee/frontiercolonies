@@ -93,7 +93,7 @@ a good personality inside.
 - [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - enemy, lover, husband
 - Michael Wilder - father
 - Diana Wilder - mother
-- Richard Dawenport - uncle
+- [Richard Dawenport](../richard_dawenport/richard_dawenport.md) - uncle
 - [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - sister-in-law
 - [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister-in-law
 - [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - grandfather-in-law

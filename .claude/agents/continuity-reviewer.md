@@ -31,7 +31,7 @@ Analyze the provided chapter draft against established narrative state to identi
 ### 2. Timeline Verification
 
 - Track time of day references and ensure logical progression
-- Verify day/date continuity with timeline/history.md
+- Verify day/date continuity with continuity.md
 - Check that elapsed time matches described activities
 - Identify anachronisms within the story's internal timeline
 

@@ -99,16 +99,16 @@ Standard, casual
 | cried / exclaimed | Surprise, emotion | ~15% |
 | answered / replied / retorted | Direct reply | ~10% |
 | whispered / murmured | Secret, emotion | ~5% |
-| asked / questioned / womdered | Question | ~5% |
+| asked / questioned / wondered | Question | ~5% |
 | went | Casual, short | Rare |
 | protested | Opposition, disagreement | Occasional |
-| callout out / threw in | Forceful remark | Occasional |
-| breathed | Murmur, secret | Occassional |
+| called out / threw in | Forceful remark | Occasional |
+| breathed | Murmur, secret | Occasional |
 | grumbled / muttered | Displeasure | Rare |
-| stammered / mumbled | Fear, embarassment | Rare |
+| stammered / mumbled | Fear, embarrassment | Rare |
 | cut in | Interruption | Rare |
 | added | Addition | Rare |
-| bellowed /roared | Loud, emotional | Rare |
+| bellowed / roared | Loud, emotional | Rare |
 
 **Note**: This list is just a rough guideline. Any tag that fits the tone and emotion of the dialogue is acceptable. Prefer variety over repetition.
 

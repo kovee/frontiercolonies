@@ -27,10 +27,10 @@ Generate **original** storylines using an established universe bible. The goal i
 
 Before ideation, verify these files exist:
 
-- `bible/style.md` - Writing constraints
-- `bible/structure.md` - Narrative arc patterns
+- `bible/narrative-style.md` - Writing constraints
+- `bible/narrative-structure.md` - Narrative arc patterns
 - `bible/characters/*.md` - Character profiles
-- `bible/universe/*.md` - Location files
+- `bible/world/*.md` - Location files
 
 If `analysis/output/*/structure.md` files exist, load them for anti-plagiarism checks.
 
@@ -45,16 +45,16 @@ Read and extract from bible:
    - Relationships between characters
    - Capabilities and limitations
 
-2. **Locations**: List all from `bible/universe/`, extract:
+2. **Locations**: List all from `bible/world/`, extract:
    - Name, atmosphere, typical story function
    - Connections between locations
 
-3. **Structure constraints**: From `bible/structure.md`:
+3. **Structure constraints**: From `bible/narrative-structure.md`:
    - Expected chapter count/length
    - Arc patterns, pacing expectations
    - Genre-specific mechanics (mystery, adventure, etc.)
 
-4. **Style constraints**: From `bible/style.md`:
+4. **Style constraints**: From `bible/narrative-style.md`:
    - Tone, vocabulary, forbidden elements
    - POV, tense, target audience
 
@@ -204,7 +204,7 @@ Create detailed chapter plan matching structure from `bible/structure.md`:
 ## Chapter 1: [Title]
 
 **Function**: [Setup/Catalyst/Development/Climax/Resolution]
-**Location**: [From bible/universe/]
+**Location**: [From bible/world/]
 **POV focus**: [Which character(s)]
 **Events**:
 - [Beat 1]

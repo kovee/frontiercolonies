@@ -66,9 +66,9 @@ Main protagonist
 - [Stephanie Falco](../stephanie_falco/stephanie_falco.md) - love interest
 - Michael Wilder - father-in-law
 - Diana Wilder - mother-in-law
-- Richard Dawenport - uncle-in-law
-- [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - sister (adopted)
-- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister (adopted)
+- [Richard Dawenport](../richard_dawenport/richard_dawenport.md) - uncle-in-law
+- [Nakamura Aika](../nakamura_aika/nakamura_aika.md) - cousin (adopted)
+- [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - love interest, cousin (adopted)
 - Nakamura Tetsuo - father (adopted)
 - Nakamura Tsumugi - mother (adopted)
 - [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - grandfather (adopted)

@@ -85,10 +85,10 @@ Good: "Claude is stubborn (Ch.2: refuses to answer to 'Claudine'; Ch.5: insists 
 
 Follow templates exactly:
 
-- `bible/style.md` → `output/[book]/style.md`
-- `bible/characters/_template.md` → `output/[book]/characters/[name].md`
-- `bible/universe/_template.md` → `output/[book]/universe/[name].md`
-- `bible/structure.md` → `output/[book]/structure.md`
+- `bible/narrative-style.md` → `output/[book]/style.md`
+- `bible/characters/.character_template.md` → `output/[book]/characters/[name].md`
+- `bible/world/locations/.location_template.md` → `output/[book]/world/[name].md`
+- `bible/narrative-structure.md` → `output/[book]/structure.md`
 
 For detailed extraction checklists, see [references/extraction-guide.md](references/extraction-guide.md).
 

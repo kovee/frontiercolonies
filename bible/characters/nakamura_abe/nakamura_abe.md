@@ -82,6 +82,8 @@ his honor, and he values that highly.
 - [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - granddaughter
 - Nakamura Tetsuo - son
 - Nakamura Tsumugi - daughter-in-law
+- Nakamura Hiro - son
+- Nakamura Aya - daughter-in-law
 - [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - grandson (adopted)
 - [Yamamoto Akira](../yamamoto_akira/yamamoto_akira.md) - friend
 - Takeda Hiromatsu - friend

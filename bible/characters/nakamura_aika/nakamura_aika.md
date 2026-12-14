@@ -89,10 +89,10 @@ Playful, confident, charming and flirtatious.
 
 ## Connections
 
-- Nakamura Tetsuo - father
-- Nakamura Tsumugi - mother
+- Nakamura Hiro - father
+- Nakamura Aya - mother
 - [Nakamura Youko](../nakamura_youko/nakamura_youko.md) - sister
-- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - brother (adopted)
+- [Nakamura Shinsei](../nakamura_shinsei/nakamura_shinsei.md) - cousin (adopted)
 - [Nakamura Abe](../nakamura_abe/nakamura_abe.md) - grandfather
 
 ## Background

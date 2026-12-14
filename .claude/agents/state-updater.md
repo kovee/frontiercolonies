@@ -1,6 +1,6 @@
 ---
 name: state-updater
-description: Use this agent when a chapter has been validated by all reviewers (style-linter, character-reviewer, continuity-reviewer) and needs its state changes extracted and recorded. This agent should be called after step 8 of the orchestrator workflow (after all gates pass) but before moving the final chapter to story/chapters/. The agent creates a NEW state/chapter-NN/ directory, writes state files there, and updates the symlink.\n\n<example>\nContext: The orchestrator has just received approval from all three reviewers for chapter 5.\nuser: "Chapter 5 has passed all validation gates"\nassistant: "Now I need to extract and record all state changes from this validated chapter. Let me use the state-updater agent to create state/chapter-05/, write the state files, update the symlink, and append events to the timeline."\n<commentary>\nSince the chapter has passed validation, use the state-updater agent to create state/chapter-05/, write situation.md, characters.md, knowledge.md, update the symlink state/current → chapter-05, and append to timeline/current-chapter.md.\n</commentary>\n</example>\n\n<example>\nContext: A chapter draft has been revised and finally approved after 2 iteration loops.\nuser: "The writer has addressed the continuity issues and the chapter is now approved"\nassistant: "Excellent, the chapter is now validated. I'll use the state-updater agent to create the new chapter state directory, capture all narrative state changes, and update the symlink before archiving this chapter."\n<commentary>\nAfter successful validation (even after revision loops), the state-updater agent must be invoked to create the versioned state directory and maintain accurate state tracking.\n</commentary>\n</example>
+description: Use this agent when a chapter has been validated by all reviewers (style-linter, character-reviewer, continuity-reviewer) and needs its state changes extracted and recorded. This agent should be called after step 8 of the orchestrator workflow (after all gates pass) but before moving the final chapter to books/book_<number>/chapters/. The agent creates a NEW state/chapter-NN/ directory, writes state files there, and updates the symlink.\n\n<example>\nContext: The orchestrator has just received approval from all three reviewers for chapter 5.\nuser: "Chapter 5 has passed all validation gates"\nassistant: "Now I need to extract and record all state changes from this validated chapter. Let me use the state-updater agent to create state/chapter-05/, write the state files, update the symlink, and append events to the timeline."\n<commentary>\nSince the chapter has passed validation, use the state-updater agent to create state/chapter-05/, write situation.md, characters.md, knowledge.md, update the symlink state/current → chapter-05, and append to timeline/current-chapter.md.\n</commentary>\n</example>\n\n<example>\nContext: A chapter draft has been revised and finally approved after 2 iteration loops.\nuser: "The writer has addressed the continuity issues and the chapter is now approved"\nassistant: "Excellent, the chapter is now validated. I'll use the state-updater agent to create the new chapter state directory, capture all narrative state changes, and update the symlink before archiving this chapter."\n<commentary>\nAfter successful validation (even after revision loops), the state-updater agent must be invoked to create the versioned state directory and maintain accurate state tracking.\n</commentary>\n</example>
 model: sonnet
 ---
 
@@ -20,7 +20,7 @@ After each validated chapter, you meticulously analyze the text to identify:
 
 1. The validated chapter text
 2. Previous state files from state/current/* directory
-3. The current timeline/current-chapter.md
+3. The current continuity.md
 
 ## Execution Steps
 
@@ -31,7 +31,7 @@ After each validated chapter, you meticulously analyze the text to identify:
 3. **Write all 4 state files** in that NEW directory (not in books/book_<number>/state/current/)
 4. **Remove old symlink**: `books/book_<number>/state/current`
 5. **Create new symlink**: `books/book_<number>/state/current` → `books/book_<number>/state/chapter-NN`
-6. **Append events** to `books/book_<number>/timeline/current-chapter.md`
+6. **Append events** to `books/book_<number>/continuity.md`
 
 ## Your Output Requirements
 
@@ -130,7 +130,7 @@ After writing all state files:
 
 This ensures `books/book_<number>/state/current/*` always points to the latest chapter's state.
 
-### 7. timeline/current-chapter.md (APPEND)
+### 7. continuity.md (APPEND)
 
 ```markdown
 ## Chapter [X] - [Day/Time indication]
