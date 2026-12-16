@@ -6,9 +6,33 @@ status: draft
 
 ## Satellites
 
+### Communication Satellites
+
+### Reconnaissance Satellites
+
+### Navigation Satellites
+
+## Probes
+
+### Reconnaissance Probes
+
+### Exploration Probes
+
+### Survey Probes
+
 ## Drones
 
+### Reconnaissance Drones
+
+### Combat Drones
+
 ## Small Craft
+
+### Shuttles
+
+### Fighters
+
+### Landing Craft
 
 ## Starships
 
@@ -136,9 +160,15 @@ Based on their capabilities and roles, combat support tenders are divided into s
 
 #### Medical Ships
 
-### Science Ships
+Medical ships are purpose built vessels to treat ill and wounded people. Some of them are tailored to the needs of a single race, while others are capable of treating multiple races at once. These ships generally not carry weapons beyond what's needed for self defense, but could be heavily armored.
 
-#### Mobile Laboratories
+| Subcategory | Description |
+| --- | --- |
+| Heavy Medical Ship | Heavy medical ships are the medical vessels with the largest capacity. They are usually attached to fleets planning planetary invasions as that's the area where the most casualties are expected. These are also the vessels dispatched to deal with large-scale pandemics. |
+| Medical Ship | Standard medical ships are typically attached to fleets and battegroups to handle the healthcare needs of the group that cannot be handled onboard other vessels. |
+| Light Medical Ship | Light medical ships are usually meant to transfer larger amount of patients from one location to another where the capacity of medical shuttles would be insufficient. |
+
+### Science Ships
 
 #### Research Vessels
 

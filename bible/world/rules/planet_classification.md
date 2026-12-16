@@ -49,22 +49,36 @@ class is the first thing to settle when a new world is described.
 - A full description combines them: e.g. *"temperate super-Earth silicate
   planet"* or *"hot Jupiter-sized gas giant"*.
 
+- Every planet has a **jump category** for hyperspace travel, based on its
+  mass (see [FTL Travel](ftl_travel.md) and the full scale in the
+  [stellar classification](stellar_classification.md#jump-category)). Only the
+  most advanced hyperdrives can use planets:
+
+  | Jump category | Mass | Planets |
+  | --- | --- | --- |
+  | 9 | 10 M⊕–13 Jupiter masses | Mega-Earths, Neptune-sized and Jupiter-sized planets |
+  | 10 | 0.1–10 M⊕ | Earth-sized and super-Earth planets, sub-Neptunes, the larger sub-Earths |
+  | – | < 0.1 M⊕ | Too small to open a jump point: most moons, dwarf planets and the smallest sub-Earths |
+
+  Earth is category 10, Jupiter category 9, and Mars (0.11 M⊕) is just large
+  enough to be category 10.
+
 ### Overview
 
-| Class | Group | Main components | Density (g/cm³) | Typical size | Status | Example |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Silicate planet](#silicate-planets) | Terrestrial | Silicate rock over an iron core | 3.5–5.5 (higher for super-Earths) | Sub-Earth to mega-Earth | Confirmed | Earth |
-| [Iron planet](#iron-planets) | Terrestrial | Iron-nickel, thin rock mantle | 5.5–8+ | Sub-Earth to super-Earth | Confirmed | Mercury |
-| [Coreless planet](#coreless-planets) | Terrestrial | Silicates with iron mixed in, no core | 3–4.5 | Earth to super-Earth | Hypothetical | None confirmed |
-| [Carbon planet](#carbon-planets) | Terrestrial | Carbides, graphite, diamond | 3–7 | Earth to super-Earth | Hypothetical | None confirmed |
-| [Ocean planet](#ocean-planets) | Volatile-rich | Rock core under a deep global water layer | 2–4 | Earth to super-Earth | Candidates | Kepler-22b (candidate) |
-| [Ice planet](#ice-planets) | Volatile-rich | Frozen water, nitrogen, methane and CO₂ over rock | 1–2.5 | Dwarf to super-Earth | Confirmed (small bodies) | Pluto |
-| [Hycean planet](#hycean-planets) | Volatile-rich | Ocean under a thick hydrogen atmosphere | 1.5–3 | Super-Earth to sub-Neptune | Candidates | K2-18b (candidate) |
-| [Gas dwarf](#gas-dwarfs) | Gas-rich | Rock/ice core in a hydrogen-helium envelope | 0.5–3 | Sub-Neptune | Confirmed | GJ 1214 b |
-| [Ice giant](#ice-giants) | Giant | Water, ammonia, methane mantle; H/He envelope | 1.2–1.8 | Neptune-sized | Confirmed | Neptune |
-| [Gas giant](#gas-giants) | Giant | Hydrogen and helium | 0.05–2 | Jupiter-sized | Confirmed | Jupiter |
-| [Helium planet](#helium-planets) | Giant | Helium-dominated envelope | 0.5–2 | Neptune- to Jupiter-sized | Hypothetical | GJ 436 b (proposed) |
-| [Chthonian planet](#chthonian-planets) | Remnant | Exposed core of a stripped giant | 5–10 | Super-Earth to mega-Earth | Hypothetical | TOI-849 b (candidate) |
+| Class | Group | Main components | Density (g/cm³) | Typical size | Status | Example | Jump category |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Silicate planet](#silicate-planets) | Terrestrial | Silicate rock over an iron core | 3.5–5.5 (higher for super-Earths) | Sub-Earth to mega-Earth | Confirmed | Earth | 10 (9 for mega-Earths) |
+| [Iron planet](#iron-planets) | Terrestrial | Iron-nickel, thin rock mantle | 5.5–8+ | Sub-Earth to super-Earth | Confirmed | Mercury | 10 |
+| [Coreless planet](#coreless-planets) | Terrestrial | Silicates with iron mixed in, no core | 3–4.5 | Earth to super-Earth | Hypothetical | None confirmed | 10 |
+| [Carbon planet](#carbon-planets) | Terrestrial | Carbides, graphite, diamond | 3–7 | Earth to super-Earth | Hypothetical | None confirmed | 10 |
+| [Ocean planet](#ocean-planets) | Volatile-rich | Rock core under a deep global water layer | 2–4 | Earth to super-Earth | Candidates | Kepler-22b (candidate) | 10 |
+| [Ice planet](#ice-planets) | Volatile-rich | Frozen water, nitrogen, methane and CO₂ over rock | 1–2.5 | Dwarf to super-Earth | Confirmed (small bodies) | Pluto | 10 (dwarf bodies: none) |
+| [Hycean planet](#hycean-planets) | Volatile-rich | Ocean under a thick hydrogen atmosphere | 1.5–3 | Super-Earth to sub-Neptune | Candidates | K2-18b (candidate) | 10 |
+| [Gas dwarf](#gas-dwarfs) | Gas-rich | Rock/ice core in a hydrogen-helium envelope | 0.5–3 | Sub-Neptune | Confirmed | GJ 1214 b | 10 |
+| [Ice giant](#ice-giants) | Giant | Water, ammonia, methane mantle; H/He envelope | 1.2–1.8 | Neptune-sized | Confirmed | Neptune | 9 |
+| [Gas giant](#gas-giants) | Giant | Hydrogen and helium | 0.05–2 | Jupiter-sized | Confirmed | Jupiter | 9 |
+| [Helium planet](#helium-planets) | Giant | Helium-dominated envelope | 0.5–2 | Neptune- to Jupiter-sized | Hypothetical | GJ 436 b (proposed) | 9 |
+| [Chthonian planet](#chthonian-planets) | Remnant | Exposed core of a stripped giant | 5–10 | Super-Earth to mega-Earth | Hypothetical | TOI-849 b (candidate) | 9–10 |
 
 ## Silicate Planets
 

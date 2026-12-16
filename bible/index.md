@@ -44,6 +44,10 @@ that only have a heading or template.
 | [Galaxy Classification](world/rules/galaxy_classification.md) | Galaxy types based on the Hubble sequence (E, S0, S, SB, Irr) with examples. | draft |
 | [Stellar Classification](world/rules/stellar_classification.md) | Star types based on the Harvard spectral classes and MK luminosity classes, with examples. | accepted |
 | [Planet Classification](world/rules/planet_classification.md) | Planet types based on composition, from silicate and iron worlds to gas giants. | accepted |
+| [Power Generation](world/rules/power_generation.md) | Power generation methods in five tiers, from steam and wind to singularity and void power. | draft |
+| [Weapon Types](world/rules/weapon_types.md) | Weapon types (kinetic, energy, antimatter, radiation, monopole, missile, chemical, biological, nanotech, sound, stellar) with the Kardashev type at which each appears. | draft |
+| [Shield Types](world/rules/shield_types.md) | Navigational shields (deflector, hyperspace) and defensive shields (kinetic, multispectral, antimatter, gravitational, void). | draft |
+| [FTL Travel](world/rules/ftl_travel.md) | Faster-than-light travel methods: warp travel (Alcubierre drive), hyperspace travel and wormholes. | draft |
 | [Stellar Vehicle Classification](world/rules/stellar_vehicle_classification.md) | Classes of spacecraft: warships, auxiliaries and civilian ships. | draft |
 
 ### Races
@@ -57,6 +61,7 @@ that only have a heading or template.
 | [Builder](world/races/builder/builder.md) | The creators of the universe; Marcus Wong's race. | stub |
 | [Degran](world/races/degran/degran.md) | Small, acid-dwelling, claustrophobic and aggressive race. | draft |
 | [Grey](world/races/grey/grey.md) | Humanity's first alien contact and enemy in the Grey Wars. | stub |
+| [Human](world/races/human/human.md) | Humanity, survivors of Earth's destruction spread across about 1,000 star systems; Type 2.3. | draft |
 | [Ling](world/races/ling/ling.md) | One of the first humanoid races; built an empire spanning realities. | stub |
 | [Noorean](world/races/noorean/noorean.md) | Human-like race allied with humanity against the Greys; Dey'ra Ni'Vool's race. | stub |
 | [Predan](world/races/predan/predan.md) | Aggressive clans allied with the Japanese Shogunate. | stub |

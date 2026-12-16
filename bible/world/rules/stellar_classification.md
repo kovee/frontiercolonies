@@ -38,27 +38,27 @@ Values are typical for main-sequence (class V) stars. Mass, radius and
 luminosity are in solar units (M☉, R☉, L☉: the Sun = 1). "Share" is the
 approximate fraction of main-sequence stars in the Sun's neighbourhood.
 
-| Class | Colour | Temperature (K) | Mass (M☉) | Radius (R☉) | Luminosity (L☉) | Main-sequence lifetime | Share |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [O](#class-o-stars) | Blue | ≥ 30,000 | ≥ 16 | ≥ 6.6 | ≥ 30,000 | 1–10 million years | ~0.00003% |
-| [B](#class-b-stars) | Blue-white | 10,000–30,000 | 2.1–16 | 1.8–6.6 | 25–30,000 | 10–400 million years | ~0.12% |
-| [A](#class-a-stars) | White to blue-white | 7,500–10,000 | 1.4–2.1 | 1.4–1.8 | 5–25 | 0.4–2 billion years | ~0.6% |
-| [F](#class-f-stars) | Yellow-white | 6,000–7,500 | 1.04–1.4 | 1.15–1.4 | 1.5–5 | 2–7 billion years | ~3% |
-| [G](#class-g-stars) | Yellow | 5,200–6,000 | 0.8–1.04 | 0.96–1.15 | 0.6–1.5 | 7–15 billion years | ~7.6% |
-| [K](#class-k-stars) | Orange | 3,700–5,200 | 0.45–0.8 | 0.7–0.96 | 0.08–0.6 | 15–70 billion years | ~12% |
-| [M](#class-m-stars) | Red-orange | 2,400–3,700 | 0.08–0.45 | ≤ 0.7 | ≤ 0.08 | 70 billion to trillions of years | ~76% |
+| Class | Colour | Temperature (K) | Mass (M☉) | Radius (R☉) | Luminosity (L☉) | Main-sequence lifetime | Share | Jump category |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [O](#class-o-stars) | Blue | ≥ 30,000 | ≥ 16 | ≥ 6.6 | ≥ 30,000 | 1–10 million years | ~0.00003% | 1 |
+| [B](#class-b-stars) | Blue-white | 10,000–30,000 | 2.1–16 | 1.8–6.6 | 25–30,000 | 10–400 million years | ~0.12% | 2 |
+| [A](#class-a-stars) | White to blue-white | 7,500–10,000 | 1.4–2.1 | 1.4–1.8 | 5–25 | 0.4–2 billion years | ~0.6% | 3 |
+| [F](#class-f-stars) | Yellow-white | 6,000–7,500 | 1.04–1.4 | 1.15–1.4 | 1.5–5 | 2–7 billion years | ~3% | 4 |
+| [G](#class-g-stars) | Yellow | 5,200–6,000 | 0.8–1.04 | 0.96–1.15 | 0.6–1.5 | 7–15 billion years | ~7.6% | 5 |
+| [K](#class-k-stars) | Orange | 3,700–5,200 | 0.45–0.8 | 0.7–0.96 | 0.08–0.6 | 15–70 billion years | ~12% | 6 |
+| [M](#class-m-stars) | Red-orange | 2,400–3,700 | 0.08–0.45 | ≤ 0.7 | ≤ 0.08 | 70 billion to trillions of years | ~76% | 7 |
 
 ### Extended and Special Classes
 
-| Class | Type | Temperature (K) | Defining feature |
-| --- | --- | --- | --- |
-| [L](#class-l-objects) | Coolest red dwarfs and brown dwarfs | 1,300–2,400 | Metal hydrides and alkali metals; dust clouds |
-| [T](#class-t-objects) | Brown dwarfs | 550–1,300 | Methane absorption |
-| [Y](#class-y-objects) | Coolest brown dwarfs | < 550 | Ammonia absorption |
-| [W](#class-w-wolfrayet-stars) | Wolf–Rayet stars | 30,000–200,000+ | Broad emission lines of helium, nitrogen, carbon or oxygen |
-| [C](#class-c-carbon-stars) | Carbon stars | ~2,500–5,000 | More carbon than oxygen in the atmosphere |
-| [S](#class-s-stars) | S-type stars | ~2,400–3,500 | Zirconium oxide bands; carbon and oxygen nearly equal |
-| [D](#class-d-white-dwarfs) | White dwarfs | ~4,000–150,000 | Stellar remnants; degenerate matter |
+| Class | Type | Temperature (K) | Defining feature | Jump category |
+| --- | --- | --- | --- | --- |
+| [L](#class-l-objects) | Coolest red dwarfs and brown dwarfs | 1,300–2,400 | Metal hydrides and alkali metals; dust clouds | 7–8 |
+| [T](#class-t-objects) | Brown dwarfs | 550–1,300 | Methane absorption | 8 |
+| [Y](#class-y-objects) | Coolest brown dwarfs | < 550 | Ammonia absorption | 8 |
+| [W](#class-w-wolfrayet-stars) | Wolf–Rayet stars | 30,000–200,000+ | Broad emission lines of helium, nitrogen, carbon or oxygen | 1–2 |
+| [C](#class-c-carbon-stars) | Carbon stars | ~2,500–5,000 | More carbon than oxygen in the atmosphere | 3–5 |
+| [S](#class-s-stars) | S-type stars | ~2,400–3,500 | Zirconium oxide bands; carbon and oxygen nearly equal | 3–5 |
+| [D](#class-d-white-dwarfs) | White dwarfs | ~4,000–150,000 | Stellar remnants; degenerate matter | 4–6 |
 
 ### Luminosity Classes (Morgan–Keenan)
 
@@ -93,6 +93,53 @@ Lowercase suffixes mark spectral features outside the norm:
 | k | Interstellar absorption lines | |
 | var | Variable spectrum | |
 | : | Uncertain classification | |
+
+### Jump Category
+
+The jump category rates the gravity well of a star or other body for
+hyperspace travel (see [FTL Travel](ftl_travel.md)). It runs from **1** for the
+strongest gravity wells to **10** for the weakest. A hyperdrive can only open a
+jump point at a body whose category its own category matches or exceeds, and
+the energy needed grows exponentially with the difference.
+
+The category depends only on **mass**, not on spectral class or size. A giant
+or supergiant keeps roughly the mass it had on the main sequence, so it is
+rated by its mass, not by its class: the red supergiant Betelgeuse is
+category 1 even though M-class stars are usually category 7.
+
+| Category | Mass | Typical bodies |
+| --- | --- | --- |
+| 1 | ≥ 16 M☉ | O stars, Wolf–Rayet stars, most supergiants and hypergiants, black holes |
+| 2 | 2.1–16 M☉ | B stars, bright giants, massive giants |
+| 3 | 1.4–2.1 M☉ | A stars, many giants, neutron stars |
+| 4 | 1.04–1.4 M☉ | F stars, heavy white dwarfs |
+| 5 | 0.8–1.04 M☉ | G stars (the Sun) |
+| 6 | 0.45–0.8 M☉ | K stars, most white dwarfs |
+| 7 | 0.08–0.45 M☉ | M stars, the smallest L-class red dwarfs |
+| 8 | 13 Jupiter masses–0.08 M☉ | Brown dwarfs (L, T and Y classes) |
+| 9 | 10 M⊕–13 Jupiter masses | Giant planets (see [Planet Classification](planet_classification.md)) |
+| 10 | 0.1–10 M⊕ | Terrestrial planets, ocean planets and gas dwarfs |
+
+Bodies below 0.1 Earth masses, such as most moons, dwarf planets and asteroids,
+have too weak a gravity well to open a jump point.
+
+A star system is rated by its strongest gravity well, which is usually its
+primary star. Multiple-star systems take the category of their most massive
+star.
+
+Examples of evolved stars rated by mass:
+
+| Star | Classification | Approximate mass (M☉) | Jump category |
+| --- | --- | --- | --- |
+| Rigel | B8 Ia | 21 | 1 |
+| Deneb | A2 Ia | 19 | 1 |
+| Betelgeuse | M1–M2 Ia–ab | 15–20 | 1 |
+| Polaris | F7 Ib | 5.4 | 2 |
+| Capella Aa | K0 III | 2.6 | 2 |
+| Pollux | K0 III | 1.9 | 3 |
+| Aldebaran | K5+ III | 1.2 | 4 |
+| Arcturus | K1.5 III | 1.1 | 4 |
+| Sirius B | DA2 | 1.0 | 5 |
 
 ## Class O Stars
 

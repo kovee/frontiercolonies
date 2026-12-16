@@ -4,32 +4,43 @@ status: draft
 
 # Degran
 
+## Physical Characteristics
+
+- **Average height**: 60–70 cm in length
+- **Average weight**: [AVERAGE WEIGHT]
+- **Native atmosphere**: Acidic oceans; oxygen is lethal to them
+- **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Lifespan**: Around 120 years
+
+Degrans are small, fishlike creatures born in the acidic oceans of a huge planet. They can only live in acid, so when leaving their homeworld, they always live in colonies or ships filled with acid.
+
+## Additional Perks
+
+Their physiology adapted to the strong gravity of their homeworld, so they are extremely sturdy.
+
 ## Race Overview
 
-The degrans are small (around 60-70 cm in length), fishlike creatures born in
-the acidic oceans of a huge planet. Their physiology adapted to the strong
-gravity of the planet, so they are extremely sturdy. They can only live in
-acid. Oxygen means death to them, so when leaving their homeworld, they always
-live in colonies or ships filled with acid. When entering other territories,
-they travel in a special personal transportation device filled with acid and
-equipped with various manipulation equipment and defensive systems.
+The degrans were only one of the eight intelligent races on their home planet, and they were the smallest and most fragile of all. But they fought with desperation, and killed every other intelligent being, so they became the ruling race on their homeworld.
 
-They were only one of the eight intelligent races on their home planet, and
-they were the smallest and most fragile of all. But they fought with
-desperation, and killed every other intelligent being, so they became the
-ruling race on their homeworld. This made them tough. They have a huge
-inferiority complex, and they always fight with brute force, so they could be
-extremely dangerous if they feel themselves threatened.
+## Base Personality
 
-This personality resulted in a number of wars with their neighbours.
-Most of them are claustrophobic, and they experience outbursts after spending
-around 10 minutes in small areas. That’s why everything they build is huge
-and spacious.
-They almost never leave their empire, because that’s the only place they feel
-themselves comfortable. The small number of degrans found outside the Degran
-Empire are mostly merchants and diplomats.
+Their history made them tough. They have a huge inferiority complex, and they always fight with brute force, so they can be extremely dangerous if they feel threatened.
 
-Their usual lifespan is around 120 years.
+Most of them are claustrophobic, and they experience outbursts after spending around 10 minutes in small areas.
+
+## Society
+
+Their personality resulted in a number of wars with their neighbours. Because of their claustrophobia, everything they build is huge and spacious.
+
+They almost never leave their empire, because that's the only place they feel comfortable. The small number of degrans found outside the Degran Empire are mostly merchants and diplomats.
+
+## Technology
+
+When entering other territories, degrans travel in a special personal transportation device filled with acid and equipped with various manipulation equipment and defensive systems.
+
+- **Kardashev type**: 2.0 (see [Technology Level](../../rules/technology_level.md#races-of-the-frontier-colonies-universe))
+- **Power tier**: III (see [Power Generation](../../rules/power_generation.md))
 
 ## Visuals
 

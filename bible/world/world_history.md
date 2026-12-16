@@ -233,12 +233,12 @@ Mirai.
 
 ### AE.463
 
-Japanese scientists discover a hypergate drifting at the edge of the Edo system.
+Japanese scientists discover a gate drifting at the edge of the Edo system.
 Despite constant studies they fail to activate the gate for centuries.
 
 ### AE.503
 
-The first Japanese ship successfully opens a jump gate to hyperspace. In the
+The first Japanese ship successfully opens a jump point to hyperspace. In the
 following years the Shogunate starts to chart and colonize the nearby star
 systems.
 

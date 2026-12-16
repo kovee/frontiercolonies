@@ -17,6 +17,8 @@ Technology level is based on the extended [Kardashev scale](https://kardashev.fa
   scale.
 - Nikolai Kardashev proposed it in 1964; Carl Sagan's 1973 modification is the
   version used here. Present-day Earth humanity rates about **0.73**.
+- In the Frontier Colonies universe, humanity rates about **2.3** at the start
+  of the books (AE.2893).
 - Besides raw energy use, a civilization's rating also considers its data usage,
   travel capability, computing level, longevity, communication and risk of
   extinction.
@@ -57,6 +59,32 @@ Technology level is based on the extended [Kardashev scale](https://kardashev.fa
 | [Type 18](#type-18-civilizations) | Adversal | Explores and fully colonizes the omniad, the one AD that contains all others. |
 | [Type 19](#type-19-civilizations) | Adversal | Limitless existence anywhere in the omniad, yet unable to pass into what lies Beyond. |
 | [Type 20](#type-20-civilizations) | Beyond | The Creator: the single supreme being and architect of reality. |
+
+## Races of the Frontier Colonies Universe
+
+Kardashev types of the known races at the start of the books (AE.2893). Like
+present-day Earth's 0.73, ratings can use two decimals to separate races within
+the same sub-type. For fallen or hiding races, the rating shows their peak; see
+the notes for their current state. The power tiers refer to
+[Power Generation](power_generation.md).
+
+| Race | Kardashev type | Power tier | Notes |
+| --- | --- | --- | --- |
+| [Builder](../races/builder/builder.md) | 7 | V | Created the universe; god-level manipulators of reality. |
+| [Ling](../races/ling/ling.md) | 5.0 (peak) | V | Built an empire spanning realities. |
+| [Angel](../races/angel/angel.md) | 4.0 (peak) | V | First intelligent race of the universe; nearly extinct, now hiding beyond the galaxies with a fraction of their former power. |
+| [Atlantean](../races/atlantean/atlantean.md) | 3.5 (peak) | V | Fallen empire; its surviving relics are far beyond current races. |
+| [Xrath](../races/xrath/xrath.md) | 2.9 | IV | Invaders who nearly wiped out the great races of the Milky Way. |
+| [Amtar](../races/amtar/amtar.md) | 2.8 | IV | One of the first thirteen great races of the Milky Way. |
+| [Sorvon](../races/sorvon/sorvon.md) | 2.6 | IV | – |
+| [Xot'ha](../races/xotha/xotha.md) | 2.5 | IV | – |
+| [Altairian](../races/altairian/altairian.md) | 2.38 | III | Among the best in the galaxy in cyber-technology and implants. |
+| [Grey](../races/grey/grey.md) | 2.37 | III | Technologically superior to humanity in the First Grey War. |
+| [Noorean](../races/noorean/noorean.md) | 2.35 | III | Has fought the Greys for centuries; slightly ahead of humanity. |
+| [Human](../races/human/human.md) | 2.3 | III | About 1,000 star systems colonized. |
+| [Vontor](../races/vontor/vontor.md) | 2.1 | III | – |
+| [Degran](../races/degran/degran.md) | 2.0 | III | – |
+| [Predan](../races/predan/predan.md) | 1.9 | III | Aggressive clans allied with the Japanese Shogunate. |
 
 ## Type 0 Civilizations
 
