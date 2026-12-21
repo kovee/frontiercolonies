@@ -34,6 +34,97 @@ The Kardashev type marks the [Technology Level](technology_level.md) at which a 
 | [Sound based weapons](#sound-based-weapons) | Sound | 0.7 |
 | [Stellar weapons](#stellar-weapons) | Stellar | 2.1 (Nicoll–Dyson beams), 2.5+ (star destruction) |
 
+## Weapon Sizes
+
+Weapons come in many different sizes from sidearms to gigantic stellar weapons. For handheld weapons the weapon size is more
+of an indicator to the physical size of the weapon, while for vehicle and planet or star mounted weapons it defines the minimal
+size of the weapon mounting point required to install the weapon.
+
+The following weapon sizes are defined:
+
+### Handheld Weapons
+
+| Size | Description |
+| --- | --- |
+| H1 | The smallest weapon size, typically hand grenades, knives or small arms belong in this category. |
+| H2 | Larger handheld weapons, like rifles or spears. |
+| H3 | Heavy handheld weapons belong in this category, like rocket launchers or heavy machine guns. |
+
+### Vehicle Mounted Weapons
+
+| Size | Description |
+| --- | --- |
+| V1 | The smallest vehicle mounted weapons, e.g. a machine gun installed on a tank. |
+| V2 | Light cannons and launchers, e.g. autocannons on infantry fighting vehicles or anti-tank missile launchers on light vehicles. |
+| V3 | Light vehicle main guns, e.g. the guns of light tanks or the rocket pods of attack helicopters. |
+| V4 | Main battle tank guns and the main weapons of combat aircraft. |
+| V5 | Heavy tank guns and self-propelled artillery, e.g. heavy lasers mounted on armoured vehicles. |
+| V6 | Heavy artillery, e.g. multiple rocket launchers or the main guns of patrol boats and corvettes. |
+| V7 | Light naval guns and mobile plasma cannons, e.g. the main guns of naval destroyers. |
+| V8 | Heavy naval guns and siege weapons, e.g. the main guns of naval cruisers or mobile ballistic missile launchers. |
+| V9 | Super-heavy guns, e.g. railway guns or the secondary batteries of naval battleships. |
+| V10 | The largest vehicle mounted weapons, e.g. the heaviest naval guns mounted on planetary battleships. |
+
+### Starship Mounted Weapons
+
+| Size | Description |
+| --- | --- |
+| S1 | The smallest starship mounted weapons, e.g. small laser guns or PDCs. |
+| S2 | The main weapons of fighters and combat drones. |
+| S3 | Heavy small craft weapons, e.g. bomber torpedoes or the main guns of gunboats. |
+| S4 | Light frigate main guns and the missile launchers of larger ships. |
+| S5 | Frigate main guns and the secondary batteries of cruisers. |
+| S6 | Destroyer main guns and heavy torpedo launchers. |
+| S7 | Cruiser main batteries. |
+| S8 | Battlecruiser and heavy cruiser spinal weapons, e.g. heavy rail guns or particle cannons. |
+| S9 | Battleship main batteries, e.g. the heaviest weapons of second-rate battleships. |
+| S10 | The largest starship mounted weapons, e.g. anti-planetary weaponry installed on first-rate battleships. |
+
+### Planetary Weapons
+
+| Size | Description |
+| --- | --- |
+| P1 | The smallest planetary defence weapons, e.g. PDCs. |
+| P2 | Air defence batteries, e.g. anti-aircraft lasers and short-range missile launchers protecting cities and bases. |
+| P3 | Surface-to-orbit missile batteries, capable of hitting small craft in low orbit. |
+| P4 | Ground-based laser batteries covering low orbit. |
+| P5 | Heavy surface-to-orbit rail guns, capable of destroying frigates. |
+| P6 | Planetary defence cannons, capable of destroying destroyers and cruisers in high orbit. |
+| P7 | Fortress cannons, e.g. heavy particle or plasma cannons capable of destroying battleships. |
+| P8 | Super-heavy defence cannons covering the planet's entire orbit and its moons. |
+| P9 | Interplanetary weapons, capable of hitting targets anywhere in the star system. |
+| P10 | The largest planetary defence weapons, typically large-scale doomsday weapons directly connected to the planet's core. |
+
+### Orbital Weapons
+
+| Size | Description |
+| --- | --- |
+| O1 | Small defensive weapons mounted on small satellites. |
+| O2 | Armed satellites, e.g. PDC or missile satellite networks, same as S2 category weapons. |
+| O3 | Defence satellites with laser or rail gun batteries, same as S3 category weapons. |
+| O4 | Small weapon platforms, same as S4 category weapons. |
+| O5 | Weapon platforms, same as S5 category weapons for frigates. |
+| O6 | Heavy weapon platforms, same as S6 category weapons for destroyers. |
+| O7 | Small orbital fortresses, same as S7 category weapons for cruisers. |
+| O8 | Orbital fortresses, same as S8 category weapons for battlecruisers. |
+| O9 | Heavy orbital fortresses, same as S9 category weapons for battleships. |
+| O10 | Large-scale orbital weapons, same as S10 category weapons for starships. |
+
+### Stellar Weapons
+
+| Size | Description |
+| --- | --- |
+| D1 | The smallest stellar weapons, capable of being built around the smallest stars, e.g. flare redirection systems around brown dwarfs. |
+| D2 | Stellar weapons built around small red dwarfs. |
+| D3 | Stellar weapons built around large red dwarfs, e.g. the smallest Nicoll–Dyson beams. |
+| D4 | Stellar weapons built around K-class stars. |
+| D5 | Stellar weapons built around Sun-like G-class stars, e.g. standard Nicoll–Dyson beams. |
+| D6 | Stellar weapons built around F-class stars. |
+| D7 | Stellar weapons built around A-class stars and neutron stars, e.g. pulsar and magnetar beams. |
+| D8 | Stellar weapons built around B-class stars, e.g. star destruction weapons. |
+| D9 | Stellar weapons built around O-class stars and supergiants, e.g. triggered supernovae. |
+| D10 | The largest stellar weapons, requiring the largest stars or black holes to be built, e.g. black hole jets. |
+
 ## Kinetic Weapons
 
 Kinetic weapons damage their targets by hitting them with a solid projectile, transferring the projectile's kinetic energy on impact. They are the oldest and most widespread type of weapon. The damage depends on the mass and speed of the projectile, so the development of kinetic weapons is mostly a search for ways to throw heavier projectiles faster. Kinetic weapons are cheap, reliable and work in any environment, but their projectiles are slow compared to energy weapons, have to be carried as ammunition, and can be dodged at long range. In space, projectiles keep flying until they hit something, so stray shots can endanger anything in their path long after a battle.

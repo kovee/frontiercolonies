@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: [AVERAGE HEIGHT]
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: Unknown world in the Andromeda galaxy
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: About 0.5–2.5 g; their four-legged build and cybernetic augmentation let them operate in high gravity
 - **Lifespan**: [AVERAGE LIFESPAN]
 
 ## Additional Perks

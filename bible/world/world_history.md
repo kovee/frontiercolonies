@@ -40,13 +40,89 @@ malfunction during inter-reality travel and crashed on Earth, in the area that
 is now known as the Mexican Gulf, near the Yucatan peninsula. The crash and the
 following climate change caused mass extinction on the planet.
 
+There has been no ling survivors. But the ship itself was sentient, and it
+survived the crash, although it was heavily damaged. The Astlan spent the next
+few million years regenerating.
+
+### BE.21307
+
+The Astlan, now sufficiently repaired finally risen to the surface of the
+Atlantic Ocean. It suffered damage that it couldn't fully repair, so it had no
+way to take off anymore, or communicate with the Ling Empire, so it was
+basically alone.
+
+Its first task was to start looking for a crew. At that time there has been no
+sentient species on Earth, so he decided to create one. Taking a developing
+mammal species from Earh it accelerated its evolution using ling genes,
+creating the atlantean race.
+
+The new race, backed by the technology of Astlan have spread across the planet,
+building the first real empire on Earth. Soon after, they were ready to start
+colonizing other planets, then other star systems as well.
+
+Utilizing ling technology they spread rapidly, and established themselves as
+one of the dominant species of the Milky Way.
+
+### BE.15743
+
+The First Xrath War. The first scouts from the Xrath Empire have reached the
+Milky Way in this year. The first race that have encountered them were the
+seela, an empire of sentient machines. The xrath invasion following the scouts
+hit the seela first, and almost annihilated their civilization within a year.
+The survivors, desperate for help, tried to organize the other species of the
+Milky Way into an alliance to counter the xrath invasion, but the organic
+species of the galaxy had a sizable distrust of the machines, so they have
+never received the support they needed, and has been defeated. What the other
+races failed to realize was that failing to stop the xrath at the edge of the
+galaxy gave them a strong bridgehead in the galaxy that no other race could
+destroy alone.
+
+In the following years the xrath started expanding their territory, first just
+attacking smaller empires and undeveloped races, but soon they've started
+targeting the bigger empires as well. Realizing the danger it was the amtars
+that pulled almost all remaining empires in the Milky Way together and forged
+the alliance that the seela couldn't. The atlanteans joined the alliance as well.
+
+Up until now the other races have only guesses about the technological
+superiority of atlanteans, but during the war it was the ling technology
+wielded by the atlanteans that became the key of defeating the xrath.
+
+However, just after the last xrath outpost has been destroyed, fear spread
+among the races of the Milky Way. They feared that the atlanteans could finish
+the job the xrath started if they wanted. Thus they've created a biological
+weapon targeting the atleanteans.
+
+### BE.14300
+
+The deployment of the anti-atlantean weapon killed hundreds of billions of
+atlanteans before they realized what is happening.
+
+Astlan, realizing what is happening, vowed revenge. He created a new generation
+of atlanteans, resistant to the weapon, and conditioned to conquer the galaxy.
+
+What followed was the biggest bloodbath the Milky Way has seen so far. The
+atlanteans conquered most of the galaxy, the remaining races fled to
+uninhabited systems to escape the rampaging atlanteans.
+
+Hundreds or years have passed, the surviving races lost most of their economic
+base, but a grey scientist managed to modify the original weapon to affect the
+new atlanteans, and the remaining races formed into a new alliance to defeat
+the atlanteans.
+
+The weapon worked, although it didn't kill the atlanteans, it weakened them
+significantly, so that the alliance had a chance to start liberating conquered
+worlds.
+
 ### BE.13504
 
 The end of the Atlantean Empire.
 
+The alliance have reached the Sol system where the surviving atlanteans made a
+last stand.
+
 ## Pre-Alliance Era
 
-### BE.35
+### BE.35 (AD 2027)
 
 After losing the war in Ukraine Russia finds itself severely weakened. With its
 military and economy in ruins, there is nothing that sustains the old system.
@@ -92,7 +168,7 @@ After the North Korean terrorist attacks on Seoul the government of the PCPS
 is overthrown by the military, and the Japanese Shogunate is formed to
 concentrate government authority under military control.
 
-### BE.26 (AD 2012)
+### BE.26
 
 Even though Taiwan joined the PCPS right when it formed the PRoGA never
 officially acknowledged it as an independent country and kept the historical
@@ -195,6 +271,14 @@ military fleet to defend the colony ships during the voyage.
 The fleet carrying the last survivors of humanity leave Colony Eden and head
 towards the Alpha Centauri system in hope of finding a habitable planet there.
 
+### AE.264
+
+The alfar make contact with the dvergar.
+
+### AE.272
+
+An alfar exploration ship discovers Earth, but it crashes in Scandinavia.
+
 ### AE.446
 
 #### March
@@ -211,7 +295,9 @@ Shogunate decides to leave the fleet and search for a new home on their own.
 
 **May 20:** Just after the separation the fleet is caught in an
 interdimensional storm sending all ships to an alternate reality of Earth’s
-past and scattering them in multiple star systems.
+past and scattering them in multiple star systems. Humanity's survivors from
+the original reality arrive in their new reality in 437 BC according to the
+calendar on Earth.
 
 **May 22:** The first Japanese expedition lands in planet Mirai in the Edo
 system.
@@ -274,7 +360,7 @@ trying to enslave their race again. What follows is the First Grey War.
 
 #### May
 
-**May 13:** After several smaller skirmishes the joint NAU-EU fleet is attacked
+**May 13:** After several smaller skirmishes the joint NAU fleet is attacked
 by the Grey 7th fleet in the LX-4523 system. Despite having more ships the
 human fleet is destroyed within an hour by the technologically superior Greys,
 who continue their advance.
@@ -282,9 +368,9 @@ who continue their advance.
 **May 17:** A few days after the battle of LX-4523 the grey fleet attacks the
 NAU colony in the Alaska system. The peaceful agricultural colony is wiped out
 by orbital bombardments resulting in more than one million deaths. It is clear
-that the NAU-EU alliance doesn’t have the strength to stop the greys.
+that the NAU doesn’t have the strength to stop the greys.
 
-**May 19:** The Treaty of London unites the human nations against the
+**May 19:** The Treaty of London unites the known human nations against the
 approaching grey threat. The Human Alliance and the Alliance Defense Force is
 officially created.
 
@@ -320,16 +406,16 @@ Massachusetts, Vermont, Maine, Florida and Texas. A Grey fleet also breaks into
 Amazonian and Caribbean territories capturing the Barbados, Grenada,
 Trinidad and Colombia systems.
 
-At the same time an NAU explorer makes contact with another race, the Nooreans,
+At the same time an NAU explorer makes contact with another race, the Alfar,
 who are at war with the Greys for centuries and are surprisingly similar to the
 humans, but they still have no idea of their common Atlantean origin. At the
-end of April Noorea joins the Alliance.
+end of April Alfheim joins the Alliance.
 
 #### May
 
 **May 5:** The Battle of Virginia. The main grey invasion force attacks the
-capital of the NAU, but suffers a devastating defeat from the Noorean Fleet.
-The Noorean intervention turns a lost war into a stalemate that lasts for years.
+capital of the NAU, but suffers a devastating defeat from the Alfar Fleet.
+The Alfar intervention turns a lost war into a stalemate that lasts for years.
 
 ### AE.668
 
@@ -359,7 +445,7 @@ The last Grey offensive of the war. A Grey fleet stronger than anyone seen
 before attacks the Alliance frontline breaking through towards Virginia. In
 the second battle of Virginia almost the whole remaining Alliance fleet meets
 the incoming Grey threat but without a real chance of winning. Even with the
-technologically superior Noorean Fleet the strength of the Grey Empire is
+technologically superior Alfar Fleet the strength of the Grey Empire is
 overwhelming.
 
 But when all seem lost the Shogunate Imperial Guard joins the battle together
@@ -373,13 +459,17 @@ retreats behind the pre-war borders. A DMZ is created along the NAU – Grey
 border. This border will be the only stable border of the Alliance in the
 coming age.
 
+As a secret appendix to the treaty, the greys reveal their reason for attacking
+both the alfar and humanity, thus both humanity and the alfar learn about their
+atlantean origins, but this knowledge is kept secret from the general public.
+
 ### AE.675
 
 #### January
 
 The first year of the upcoming century that is called the Second Golden Age of
 Humanity. Internal disputes within the Alliance are at their lowest, and human
-territories start to expand rapidly due to the increasing usage of Noorean and
+territories start to expand rapidly due to the increasing usage of Alfar and
 Shogunate technology.
 
 ### AE.703
@@ -452,3 +542,5 @@ Shinsei is a disgraced lieutenant of the Shogunate Navy, and captain of the
 corvette Shiratsuyu, but without a chance of further promotion. That's when he
 is suddenly transferred to the Imperial Guard and promoted to lieutenant
 commander.
+
+### AE.2895 (AD 2012)

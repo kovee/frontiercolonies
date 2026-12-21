@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: 2 m in their true form
 - **Average weight**: None in their true form (energy beings)
+- **Home planet**: [HOME PLANET OF THE RACE]
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: Unaffected in their true form (energy beings)
 - **Lifespan**: Around 500 years; the bright blue leaders are immortal, most of them living for millions of years
 
 The amtars are energy beings without a material body. In their true form, they are two-metre-high energy spheres. Their colour varies as they age: at birth it is deep red, and when they die, it is dark blue. A small group is bright blue; they are the immortal leaders of the race.

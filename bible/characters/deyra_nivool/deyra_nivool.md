@@ -16,7 +16,7 @@ status: draft
 
 ## Appearance
 
-- **Race**: noorean
+- **Race**: alfar
 - **Gender**: female
 - **Age**: 19
 - **Hair**: blue, short
@@ -37,7 +37,7 @@ status: draft
 
 ### Cybernetics
 
-- NRR-994 neural interface to control noorean vehicles
+- ARR-994 bioneural interface to control alfar vehicles
 
 ### Visuals
 
@@ -51,13 +51,13 @@ status: draft
 
 ## Affiliations
 
-- Noorean Royal Family, princess, heir to the throne
+- Alfar Royal Family, princess, heir to the throne
 - Empire of the Rising Sun
 - Orion Alliance
 
 ## Personality
 
-She’s typical noorean, proud and reserved, rarely involving herself too much
+She’s typical alfar, proud and reserved, rarely involving herself too much
 with humans. She is also the scientist type, always looking for the scientific
 explanation of everything.
 
@@ -88,12 +88,12 @@ explanation of everything.
 
 ## Background
 
-She is the first princess of Noorea, heir of the Noorean throne.
+She is the first princess of Alfheim, heir of the Alfar throne.
 
-Despite her young age she’s been considered the best pilot of Noorea. She is
+Despite her young age she’s been considered the best pilot of Alfheim. She is
 also a good archeologist, looking to uncover the strange ancestry legends of
-Noorea, and the still unanswered question of what’s the relation between humans
-and nooreans, since the two races were supposed to have evolved separately in
+Alfheim, and the still unanswered question of what’s the relation between humans
+and alfar, since the two races were supposed to have evolved separately in
 different parts of the galaxy, yet they mostly share the same DNA.
 
 ## Speech Patterns

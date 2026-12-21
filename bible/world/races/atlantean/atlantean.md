@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: [AVERAGE HEIGHT]
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: Earth, in the Sol system
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: About 0.5–1.5 g; they lived on Earth
 - **Lifespan**: [AVERAGE LIFESPAN]
 
 ## Additional Perks

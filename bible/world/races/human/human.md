@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: Around 1.7 m
 - **Average weight**: Around 70 kg
+- **Home planet**: Earth, in the Sol system; uninhabitable since World War III
 - **Native atmosphere**: Nitrogen-oxygen atmosphere (about 21% oxygen) of Earth-like worlds
 - **Temperature range**: About 0–35 °C
 - **Pressure range**: About 0.6–2 bar
+- **Gravity range**: About 0.5–1.5 g
 - **Lifespan**: ~80-120 years, depending on environment
 
 ## Additional Perks
@@ -19,11 +21,11 @@ Humans have no natural special abilities, but cybernetic implants are widespread
 
 ## Race Overview
 
-Humans evolved on Earth in the Sol system. Unknown to them, they share an Atlantean origin with the nooreans.
+Humans evolved on Earth in the Sol system. Unknown to them, they share an Atlantean origin with the alfar.
 
 World War III made Earth uninhabitable. Out of 8 billion people, less than 2 million survived, and they moved to Colony Eden on the Moon by AE.1. When it became clear that the colony could not sustain them for long, the nations built an emigrant fleet, which left the Moon in AE.109 for the Alpha Centauri system. From there, humanity spread to the stars, and the first expansion era began in AE.615.
 
-In AE.666, humanity made first contact with an alien race, the greys, who attacked immediately, starting the First Grey War. The nooreans became humanity's allies in the war.
+In AE.666, humanity made first contact with an alien race, the greys, who attacked immediately, starting the First Grey War. The alfar became humanity's allies in the war.
 
 ## Base Personality
 

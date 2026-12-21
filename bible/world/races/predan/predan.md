@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: Around 1.7 m
 - **Average weight**: Around 70 kg
+- **Home planet**: [HOME PLANET OF THE RACE]
 - **Native atmosphere**: Nitrogen-oxygen atmosphere of Earth-like worlds; tolerates oxygen levels of about 15–30%
 - **Temperature range**: About −20–50 °C
 - **Pressure range**: About 0.4–3 bar
+- **Gravity range**: About 0.4–2 g
 - **Lifespan**: ~70–100 years, depending on environment
 
 ## Additional Perks

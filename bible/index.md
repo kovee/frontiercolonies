@@ -10,6 +10,7 @@ that only have a heading or template.
 
 ## Contents
 
+- [Glossary](#glossary)
 - [Style Guides](#style-guides)
 - [World](#world)
   - [History](#history)
@@ -20,6 +21,12 @@ that only have a heading or template.
   - [Planned Sections](#planned-sections)
 - [Characters](#characters)
 - [Templates](#templates)
+
+## Glossary
+
+| Document | Description | Status |
+| --- | --- | --- |
+| [Glossary](glossary.md) | Alphabetical list of terms, names and abbreviations, with links to their detailed descriptions. | draft |
 
 ## Style Guides
 
@@ -52,23 +59,24 @@ that only have a heading or template.
 
 ### Races
 
-| Race | Description | Status |
-| --- | --- | --- |
-| [Altairian](world/races/altairian/altairian.md) | Tall, technologically gifted, extremely xenophobic relatives of the Greys who worship the Builders. | draft |
-| [Amtar](world/races/amtar/amtar.md) | Ancient energy beings, one of the first thirteen great races, disguised as insect-like creatures. | draft |
-| [Angel](world/races/angel/angel.md) | The first intelligent race of the universe, now hiding beyond the galaxies. | stub |
-| [Atlantean](world/races/atlantean/atlantean.md) | The fallen empire whose relics everyone is hunting; Shinsei's race. | stub |
-| [Builder](world/races/builder/builder.md) | The creators of the universe; Marcus Wong's race. | stub |
-| [Degran](world/races/degran/degran.md) | Small, acid-dwelling, claustrophobic and aggressive race. | draft |
-| [Grey](world/races/grey/grey.md) | Humanity's first alien contact and enemy in the Grey Wars. | stub |
-| [Human](world/races/human/human.md) | Humanity, survivors of Earth's destruction spread across about 1,000 star systems; Type 2.3. | draft |
-| [Ling](world/races/ling/ling.md) | One of the first humanoid races; built an empire spanning realities. | stub |
-| [Noorean](world/races/noorean/noorean.md) | Human-like race allied with humanity against the Greys; Dey'ra Ni'Vool's race. | stub |
-| [Predan](world/races/predan/predan.md) | Aggressive clans allied with the Japanese Shogunate. | stub |
-| [Sorvon](world/races/sorvon/sorvon.md) | – | stub |
-| [Vontor](world/races/vontor/vontor.md) | – | stub |
-| [Xot'ha](world/races/xotha/xotha.md) | – | stub |
-| [Xrath](world/races/xrath/xrath.md) | Invaders of the First Xrath Invasion. | stub |
+| Race | Home planet | Description | Status |
+| --- | --- | --- | --- |
+| [Alfar](world/races/alfar/alfar.md) | Alfheim | Human-like race allied with humanity against the Greys; Dey'ra Ni'Vool's race. | draft |
+| [Altairian](world/races/altairian/altairian.md) | Artificial star system | Tall, technologically gifted, extremely xenophobic relatives of the Greys who worship the Builders. | draft |
+| [Amtar](world/races/amtar/amtar.md) | – | Ancient energy beings, one of the first thirteen great races, disguised as insect-like creatures. | draft |
+| [Angel](world/races/angel/angel.md) | None (starship fleet) | The first intelligent race of the universe, now hiding beyond the galaxies. | stub |
+| [Atlantean](world/races/atlantean/atlantean.md) | Earth | The fallen empire whose relics everyone is hunting; Shinsei's race. | stub |
+| [Builder](world/races/builder/builder.md) | – | The creators of the universe; Marcus Wong's race. | stub |
+| [Degran](world/races/degran/degran.md) | Acid-ocean giant planet | Small, acid-dwelling, claustrophobic and aggressive race. | draft |
+| [Dvergar](world/races/dvergar/dvergar.md) | Ymir system (homeworld destroyed) | Grumpy, technologically gifted space dwarves related to humans, isolated in their fortress home system. | draft |
+| [Grey](world/races/grey/grey.md) | – | Humanity's first alien contact and enemy in the Grey Wars. | stub |
+| [Human](world/races/human/human.md) | Earth (uninhabitable) | Humanity, survivors of Earth's destruction spread across about 1,000 star systems; Type 2.3. | draft |
+| [Ling](world/races/ling/ling.md) | Another reality | One of the first humanoid races; built an empire spanning realities. | stub |
+| [Predan](world/races/predan/predan.md) | – | Aggressive clans allied with the Japanese Shogunate. | stub |
+| [Sorvon](world/races/sorvon/sorvon.md) | – | – | stub |
+| [Vontor](world/races/vontor/vontor.md) | – | – | stub |
+| [Xot'ha](world/races/xotha/xotha.md) | – | – | stub |
+| [Xrath](world/races/xrath/xrath.md) | Andromeda galaxy | Invaders of the First Xrath Invasion. | stub |
 
 ### Empires
 
@@ -106,7 +114,7 @@ These directories exist but have no documents yet:
 | [Lars Svensson](characters/lars_svensson/lars_svensson.md) | Human | Former NAU marine and leader of the mercenary group Deathclaw. |
 | [Stephanie Falco](characters/stephanie_falco/stephanie_falco.md) | Vampire | Bounty hunter working for Anderson; the unknowing heir of the Three Moon Kingdom. |
 | [Marcus Wong](characters/marcus_wong/marcus_wong.md) | Builder | A Builder living as a human crime lord, leader of the Pink Unicorn. |
-| [Dey'ra Ni'Vool](characters/deyra_nivool/deyra_nivool.md) | Noorean | Noorean princess, ace pilot and archaeologist. |
+| [Dey'ra Ni'Vool](characters/deyra_nivool/deyra_nivool.md) | Alfar | Alfar princess, ace pilot and archaeologist. |
 | [Richard Dawenport](characters/richard_dawenport/richard_dawenport.md) | Human | NAU president and xenophobe gathering Atlantean relics for ultimate power; Freya's uncle. |
 | [Michael Wilder](characters/michael_wilder/michael_wilder.md) | Human | Fleet admiral and commander-in-chief of the NAU Navy; Freya's father. |
 

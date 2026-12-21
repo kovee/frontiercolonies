@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: [AVERAGE HEIGHT]
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: Not applicable; they exist outside the universe they created
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: Not applicable; they created the universe and exist outside its physical laws
 - **Lifespan**: [AVERAGE LIFESPAN]
 
 ## Additional Perks

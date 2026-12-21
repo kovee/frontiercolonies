@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: Around 3 m
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: A planet in an artificially created star system; who built the system is unknown
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: About 0.3–1.2 g; their tall, extremely thin build suits low gravity
 - **Lifespan**: Around 80 years, usually doubled by cyber-technology
 
 Altairians have pale grey skin and an extremely thin figure with a T-shaped neck.
@@ -29,7 +31,7 @@ In their eyes, every other race is inferior. To put it simply, the altairians ar
 
 - The amtars earned their respect with their technological superiority.
 - They treat humans somewhat equal because of their military power.
-- They almost admire the nooreans because of their superior starships.
+- They almost admire the alfar because of their superior starships.
 
 ## Society
 

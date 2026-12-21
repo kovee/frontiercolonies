@@ -80,11 +80,12 @@ the notes for their current state. The power tiers refer to
 | [Xot'ha](../races/xotha/xotha.md) | 2.5 | IV | – |
 | [Altairian](../races/altairian/altairian.md) | 2.38 | III | Among the best in the galaxy in cyber-technology and implants. |
 | [Grey](../races/grey/grey.md) | 2.37 | III | Technologically superior to humanity in the First Grey War. |
-| [Noorean](../races/noorean/noorean.md) | 2.35 | III | Has fought the Greys for centuries; slightly ahead of humanity. |
+| [Alfar](../races/alfar/alfar.md) | 2.35 | III | Has fought the Greys for centuries; slightly ahead of humanity. |
 | [Human](../races/human/human.md) | 2.3 | III | About 1,000 star systems colonized. |
 | [Vontor](../races/vontor/vontor.md) | 2.1 | III | – |
 | [Degran](../races/degran/degran.md) | 2.0 | III | – |
 | [Predan](../races/predan/predan.md) | 1.9 | III | Aggressive clans allied with the Japanese Shogunate. |
+| [Dvergar](../races/dvergar/dvergar.md) | 1.8 | IV | Grumpy space dwarves. |
 
 ## Type 0 Civilizations
 

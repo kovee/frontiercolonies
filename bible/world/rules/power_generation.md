@@ -16,9 +16,76 @@ The table maps each tier to the typical output of a single power plant or reacto
 | --- | --- | --- | --- | --- |
 | I | Steam, wind, hydroelectric, chemical | 10<sup>0</sup>–10<sup>9</sup> W (W–GW) | 0.5–0.7 | – |
 | II | Solar, geothermal, nuclear, radioisotope | 10<sup>2</sup>–10<sup>10</sup> W (100 W–10 GW) | 0.7–1.0 | – |
-| III | Fusion, antimatter | 10<sup>9</sup>–10<sup>15</sup> W (GW–PW) | 1.0–2.4 | Human, Noorean, Grey, Altairian, Predan, Vontor, Degran |
-| IV | Dark matter, singularity | 10<sup>15</sup>–10<sup>21</sup> W (PW–ZW) | 2.4–3.0 | Amtar, Xrath, Xot'ha, Sorvon |
+| III | Fusion, antimatter | 10<sup>9</sup>–10<sup>15</sup> W (GW–PW) | 1.0–2.4 | Human, Alfar, Grey, Altairian, Predan, Vontor, Degran |
+| IV | Dark matter, singularity | 10<sup>15</sup>–10<sup>21</sup> W (PW–ZW) | 2.4–3.0 | Amtar, Xrath, Xot'ha, Sorvon, Dvergar |
 | V | Exotic matter, crystal resonance, void | 10<sup>21</sup> W and above | 3.0+ | Builder, Ling, Angel, Atlantean |
+
+> [!NOTE]
+> The [dvergar](../races/dvergar/dvergar.md) are the known exception. They rate only about 1.8 on the Kardashev scale, since they are confined to their home system and lag behind in FTL technology, yet they use Tier IV singularity reactors and graviton-based technologies such as gravitational shields.
+
+## Reactor/Generator Sizes
+
+Reactors of all types come in various sizes depending on where they are installed. Larger reactors have a better energy output, but they also use more fuel (where it is applicable).
+
+### Vehicle Mounted Reactors
+
+| Size | Description |
+| --- | --- |
+| V1 | The smallest vehicle mounted power plants, installed in e.g. a motorcycle. Androids typically use this size too. |
+| V2 | Power plants of cars and light utility vehicles. |
+| V3 | Power plants of armoured cars, light aircraft and small boats. |
+| V4 | Power plants of infantry fighting vehicles and helicopters. |
+| V5 | Power plants of main battle tanks and combat aircraft. |
+| V6 | Power plants of heavy tanks, transport aircraft and patrol boats. |
+| V7 | Power plants of mobile command vehicles, heavy bombers and corvettes. |
+| V8 | Power plants of land crawlers and maritime frigates and destroyers. |
+| V9 | Power plants of maritime cruisers and aircraft carriers. |
+| V10 | The largest vehicle mounted power plants, typically to power something like a maritime battleship. |
+
+### Stellar Vehicle Mounted Reactors
+
+| Size | Description |
+| --- | --- |
+| S1 | The smallest starship mounted power plants, typically for drones, fighters and shuttles. |
+| S2 | Power plants of small civilian vessels, the most common size for civilian ships. |
+| S3 | Power plants of large freighters, gunboats and light frigates. |
+| S4 | Power plants of frigates and heavy frigates. |
+| S5 | Power plants of destroyer escorts and light carriers. |
+| S6 | Power plants of destroyers and heavy destroyers. |
+| S7 | Power plants of light cruisers, carriers and assault cruisers. |
+| S8 | Power plants of heavy cruisers, battlecruisers and heavy amphibious assault ships. |
+| S9 | Power plants of fourth-rate and third-rate battleships, fleet carriers and assault carriers. |
+| S10 | The largest power plants powering battleships. |
+
+### Orbital Structure Mounted Reactors
+
+| Size | Description |
+| --- | --- |
+| O1 | The smallest power plants, typically used by satellites. |
+| O2 | Power plants of armed defence satellites and small relay stations. |
+| O3 | Power plants of small research stations and outposts. |
+| O4 | Power plants of civilian stations and small weapon platforms. |
+| O5 | Power plants of trading stations, shipyards and weapon platforms. |
+| O6 | Power plants of large civilian stations and heavy weapon platforms. |
+| O7 | Power plants of starbases and small orbital fortresses. |
+| O8 | Power plants of orbital fortresses and large shipyards. |
+| O9 | Power plants of fleet bases, heavy orbital fortresses and orbital habitats. |
+| O10 | The largest power plants to power entire colonies. |
+
+### Planetary Reactors
+
+| Size | Description |
+| --- | --- |
+| P1 | The smallest planetary power plants, used to power small outposts. |
+| P2 | Power plants of military bases and small settlements. |
+| P3 | Power plants of towns. |
+| P4 | Power plants of cities. |
+| P5 | Power plants of large cities and spaceports. |
+| P6 | Power plants of metropolitan areas. |
+| P7 | Power plants of megacities or small countries. |
+| P8 | Power plants supplying entire continents. |
+| P9 | Power plants supplying several continents, or entire small moons and dwarf planets. |
+| P10 | The largest planetary power plants capable of powering the entire planet alone. |
 
 ## Tier I
 

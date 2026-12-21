@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: [AVERAGE HEIGHT]
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: [HOME PLANET OF THE RACE]
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: About 0.3–1 g; physically weaker than their altairian cousins
 - **Lifespan**: [AVERAGE LIFESPAN]
 
 ## Additional Perks

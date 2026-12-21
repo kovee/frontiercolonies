@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: [AVERAGE HEIGHT]
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: Unknown; they came to the Milky Way of this reality from another reality
 - **Native atmosphere**: [NATIVE ATMOSPHERE/BIOSPHERE OF THE RACE]
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: About 0.5–1.5 g; a humanoid race, though their technology has long made gravity irrelevant
 - **Lifespan**: [AVERAGE LIFESPAN]
 
 ## Additional Perks

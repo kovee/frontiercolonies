@@ -8,9 +8,11 @@ status: draft
 
 - **Average height**: 60–70 cm in length
 - **Average weight**: [AVERAGE WEIGHT]
+- **Home planet**: A huge planet with acidic oceans and strong gravity
 - **Native atmosphere**: Acidic oceans; oxygen is lethal to them
 - **Temperature range**: [THE TEMPERATURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
 - **Pressure range**: [THE PRESSURE RANGE ACCEPTABLE FOR THE RACE WITHOUT ADDITIONAL PROTECTION]
+- **Gravity range**: About 1–3 g; adapted to the strong gravity of their homeworld
 - **Lifespan**: Around 120 years
 
 Degrans are small, fishlike creatures born in the acidic oceans of a huge planet. They can only live in acid, so when leaving their homeworld, they always live in colonies or ships filled with acid.
