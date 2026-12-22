@@ -70,7 +70,7 @@ that only have a heading or template.
 | [Degran](world/races/degran/degran.md) | Acid-ocean giant planet | Small, acid-dwelling, claustrophobic and aggressive race. | draft |
 | [Dvergar](world/races/dvergar/dvergar.md) | Ymir system (homeworld destroyed) | Grumpy, technologically gifted space dwarves related to humans, isolated in their fortress home system. | draft |
 | [Grey](world/races/grey/grey.md) | – | Humanity's first alien contact and enemy in the Grey Wars. | stub |
-| [Human](world/races/human/human.md) | Earth (uninhabitable) | Humanity, survivors of Earth's destruction spread across about 1,000 star systems; Type 2.3. | draft |
+| [Human](world/races/human/human.md) | Earth (uninhabitable) | Humanity, survivors of Earth's destruction spread across a few thousand star systems; Type 2.3. | draft |
 | [Ling](world/races/ling/ling.md) | Another reality | One of the first humanoid races; built an empire spanning realities. | stub |
 | [Predan](world/races/predan/predan.md) | – | Aggressive clans allied with the Japanese Shogunate. | stub |
 | [Sorvon](world/races/sorvon/sorvon.md) | – | – | stub |
@@ -110,7 +110,7 @@ These directories exist but have no documents yet:
 | [Nakamura Aika](characters/nakamura_aika/nakamura_aika.md) | Human | Youko's sister; a famous idol who is secretly the hacker St4rf1sh. |
 | [Nakamura Abe](characters/nakamura_abe/nakamura_abe.md) | Human | Head of the Nakamura clan and member of the Kuroi Ryu. |
 | [Yamamoto Akira](characters/yamamoto_akira/yamamoto_akira.md) | Human | Commander of the imperial fleet, head of the Yamamoto clan and member of the Kuroi Ryu; arranged Shinsei's banishment. |
-| [David Anderson](characters/david_anderson/david_anderson.md) | Human | Former EU special forces officer coordinating the Yamamoto clan's relic hunting on the frontier. |
+| [David Anderson](characters/david_anderson/david_anderson.md) | Human | Former NAU special forces officer coordinating the Yamamoto clan's relic hunting on the frontier. |
 | [Lars Svensson](characters/lars_svensson/lars_svensson.md) | Human | Former NAU marine and leader of the mercenary group Deathclaw. |
 | [Stephanie Falco](characters/stephanie_falco/stephanie_falco.md) | Vampire | Bounty hunter working for Anderson; the unknowing heir of the Three Moon Kingdom. |
 | [Marcus Wong](characters/marcus_wong/marcus_wong.md) | Builder | A Builder living as a human crime lord, leader of the Pink Unicorn. |

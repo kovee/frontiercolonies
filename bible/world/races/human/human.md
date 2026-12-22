@@ -33,13 +33,13 @@ In AE.666, humanity made first contact with an alien race, the greys, who attack
 
 ## Society
 
-Humanity is divided into rival nations, the most important of them being the Japanese Shogunate, the North Atlantic Union (NAU), the European Union (EU) and the People's Republic of Greater Asia (PRoGA). In AE.666, the Treaty of London united the human nations against the greys in the Human Alliance, with the Alliance Defense Force as its joint military.
+Humanity is divided into rival nations, the most important of them being the Japanese Shogunate, the North Atlantic Union (NAU) and the People's Republic of Greater Asia (PRoGA). In AE.666, the Treaty of London united the human nations against the greys in the Human Alliance, with the Alliance Defense Force as its joint military.
 
 Humanity's military power earned it a certain respect even among xenophobic races such as the altairians.
 
 ## Technology
 
-Humans have colonized about 1,000 star systems, travelling between them with hyperdrives and warp drives powered mostly by fusion and antimatter reactors.
+Humans have colonized a few thousand star systems, travelling between them with hyperdrives and warp drives powered mostly by fusion and antimatter reactors.
 
 - **Kardashev type**: 2.3 (see [Technology Level](../../rules/technology_level.md#races-of-the-frontier-colonies-universe))
 - **Power tier**: III (see [Power Generation](../../rules/power_generation.md))

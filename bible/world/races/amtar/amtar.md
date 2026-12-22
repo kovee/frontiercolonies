@@ -24,7 +24,7 @@ The amtars are energy beings without a material body. In their true form, they a
 
 ## Race Overview
 
-The amtars are one of the first thirteen great races of the Milky Way, and one of the two surviving races of the First Xrath Invasion.
+The amtars are one of the first thirteen great races of the Milky Way, and one of the surviving races of the First Xrath Invasion.
 
 ## Base Personality
 

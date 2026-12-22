@@ -31,7 +31,7 @@ civilizations across countless realities.
 One such race has been the Lings, one of the first humanoid races. The lings
 built an empire spanning beyond the boundaries of realities and eventually
 became the strongest empire that ever existed in the universe. Eventually,
-they even arrived to the Milky Way of our reality.
+they even arrived in the Milky Way of our reality.
 
 ## Atlantean Era
 
@@ -40,23 +40,23 @@ malfunction during inter-reality travel and crashed on Earth, in the area that
 is now known as the Mexican Gulf, near the Yucatan peninsula. The crash and the
 following climate change caused mass extinction on the planet.
 
-There has been no ling survivors. But the ship itself was sentient, and it
+There were no ling survivors. But the ship itself was sentient, and it
 survived the crash, although it was heavily damaged. The Astlan spent the next
-few million years regenerating.
+several million years regenerating.
 
-### BE.21307
+### BE.51307
 
-The Astlan, now sufficiently repaired finally risen to the surface of the
-Atlantic Ocean. It suffered damage that it couldn't fully repair, so it had no
-way to take off anymore, or communicate with the Ling Empire, so it was
-basically alone.
+The Astlan, now sufficiently repaired, finally rose to the surface of the
+Atlantic Ocean. It suffered damage that it couldn't fully repair without access
+to materials not found in this universe, so it had no way to take off anymore,
+or communicate with the Ling Empire, so it was basically alone.
 
-Its first task was to start looking for a crew. At that time there has been no
-sentient species on Earth, so he decided to create one. Taking a developing
-mammal species from Earh it accelerated its evolution using ling genes,
+Its first task was to start looking for a crew. At that time there was no
+sentient species on Earth, so it decided to create one. Taking the developing
+early humanoids of Earth it accelerated their evolution using ling genes,
 creating the atlantean race.
 
-The new race, backed by the technology of Astlan have spread across the planet,
+The new race, backed by the technology of Astlan, spread across the planet,
 building the first real empire on Earth. Soon after, they were ready to start
 colonizing other planets, then other star systems as well.
 
@@ -65,14 +65,14 @@ one of the dominant species of the Milky Way.
 
 ### BE.15743
 
-The First Xrath War. The first scouts from the Xrath Empire have reached the
-Milky Way in this year. The first race that have encountered them were the
+The First Xrath Invasion. The first scouts from the Xrath Empire have reached
+the Milky Way in this year. The first race that have encountered them were the
 seela, an empire of sentient machines. The xrath invasion following the scouts
 hit the seela first, and almost annihilated their civilization within a year.
 The survivors, desperate for help, tried to organize the other species of the
 Milky Way into an alliance to counter the xrath invasion, but the organic
-species of the galaxy had a sizable distrust of the machines, so they have
-never received the support they needed, and has been defeated. What the other
+species of the galaxy had a sizable distrust of the machines, so they
+never received the support they needed, and were defeated. What the other
 races failed to realize was that failing to stop the xrath at the edge of the
 galaxy gave them a strong bridgehead in the galaxy that no other race could
 destroy alone.
@@ -90,21 +90,22 @@ wielded by the atlanteans that became the key of defeating the xrath.
 However, just after the last xrath outpost has been destroyed, fear spread
 among the races of the Milky Way. They feared that the atlanteans could finish
 the job the xrath started if they wanted. Thus they've created a biological
-weapon targeting the atleanteans.
+weapon targeting the atlanteans.
 
 ### BE.14300
 
 The deployment of the anti-atlantean weapon killed hundreds of billions of
 atlanteans before they realized what is happening.
 
-Astlan, realizing what is happening, vowed revenge. He created a new generation
+Astlan, realizing what is happening, vowed revenge. It created a new generation
 of atlanteans, resistant to the weapon, and conditioned to conquer the galaxy.
 
 What followed was the biggest bloodbath the Milky Way has seen so far. The
-atlanteans conquered most of the galaxy, the remaining races fled to
-uninhabited systems to escape the rampaging atlanteans.
+atlanteans conquered most of the galaxy, enslaving or destroying many races.
+The remaining races fled to uninhabited systems to escape the rampaging
+atlanteans.
 
-Hundreds or years have passed, the surviving races lost most of their economic
+Hundreds of years have passed, the surviving races lost most of their economic
 base, but a grey scientist managed to modify the original weapon to affect the
 new atlanteans, and the remaining races formed into a new alliance to defeat
 the atlanteans.
@@ -117,8 +118,38 @@ worlds.
 
 The end of the Atlantean Empire.
 
-The alliance have reached the Sol system where the surviving atlanteans made a
-last stand.
+Knowing that it is not possible to stop the alliance, Astlan tried to ensure
+the survival of the atlantean race. It created a handful of atlantean newborns
+in isolation, so that they won't be affected by the bioweapon, and launched
+them into deep space in sleeper pods so that at least the race survives, even
+if the empire does not.
+
+The alliance reached the Sol system where the surviving atlanteans made a
+last stand. During the battle the singularity reactor of a destroyed atlantean
+battleship ran out of control and created a black hole above the North Pole for
+a short time.
+
+The resulting tidal forces devastated the whole planet, effectively destroying
+the atlantean capital. Astlan itself was heavily damaged as well, and sank
+below the Atlantic Ocean.
+
+<div align="center">
+    <img src="./images/battle_of_earth.png" alt="Battle of Earth"/>
+</div>
+
+With the capital and most of its military gone, the surviving atlanteans were
+mostly hunted down by the other races.
+
+There were some survivors though. These survivors became the ancestors of
+modern day humanity on Earth, the alfar on Alfheim and the dvergar on Ymir. Cut
+from their home, weakened by the bioweapon these survivors basically had to
+start everything from scratch. Over the centuries they have even lost the
+knowledge of their ancestry, although some of their legends always hinted at
+their history.
+
+From this point onwards, the history of humanity follows the known history up
+to the point of the Russo-Ukrainian war, which became a turning point that
+brought humanity back to the stars.
 
 ## Pre-Alliance Era
 
@@ -228,6 +259,11 @@ Project Starlight officially begins in cooperation between the Japanese
 Shogunate, the North Atlantic Union and the PRoGA. A goal is to build
 a spaceship that is capable to leave Earth and return safely.
 
+### BE.20
+
+All remaining humans on Earth are joined to the Starlight Alliance with the
+goal to find a way to escape Earth.
+
 ### BE.10
 
 After someone breaks into the Japanese shelter the Japanese science team finds
@@ -268,7 +304,7 @@ military fleet to defend the colony ships during the voyage.
 
 ### AE.109
 
-The fleet carrying the last survivors of humanity leave Colony Eden and head
+The fleet carrying the last survivors of humanity leaves Colony Eden and head
 towards the Alpha Centauri system in hope of finding a habitable planet there.
 
 ### AE.264
@@ -296,7 +332,7 @@ Shogunate decides to leave the fleet and search for a new home on their own.
 **May 20:** Just after the separation the fleet is caught in an
 interdimensional storm sending all ships to an alternate reality of Earth’s
 past and scattering them in multiple star systems. Humanity's survivors from
-the original reality arrive in their new reality in 437 BC according to the
+the original reality arrive in their new reality in 438 BC according to the
 calendar on Earth.
 
 **May 22:** The first Japanese expedition lands in planet Mirai in the Edo
@@ -336,8 +372,6 @@ The first successful NAU hyperspace jump experiments.
 
 A NAU explorer makes contact with the PRoGA colony in the Heinan system.
 
-## Alliance Era
-
 ### AE.565
 
 Leaders of the PRoGA and the NAU sign the Treaty of Washington renewing the old
@@ -348,6 +382,8 @@ alliance between the two countries.
 Contact is established with all the human nations except the Shogunate.
 The first expansion era starts as all nations begin colonizing the nearby star
 systems.
+
+## Alliance Era
 
 ### AE.666
 
@@ -371,12 +407,12 @@ by orbital bombardments resulting in more than one million deaths. It is clear
 that the NAU doesn’t have the strength to stop the greys.
 
 **May 19:** The Treaty of London unites the known human nations against the
-approaching grey threat. The Human Alliance and the Alliance Defense Force is
+approaching grey threat. The Human Alliance and the Alliance Defense Force are
 officially created.
 
 #### June
 
-**June 25:** The Battle of Delaware. The grey fleet arrives to the Delaware
+**June 25:** The Battle of Delaware. The grey fleet arrives in the Delaware
 system and attacks the colonies of Wilmington and Georgetown defended by the
 3rd NAU Fleet. The 5th Alliance Fleet surprises the grey supply fleet at the
 edge of the system and destroys it, while the 6th and 1st Alliance Fleets
@@ -428,7 +464,7 @@ gains them an extremely valuable ally for the upcoming centuries.
 
 #### January
 
-The Shogunate discovers a second hypergate in the Aomori system. Exploring the
+The Shogunate discovers a second gate in the Aomori system. Exploring the
 ancient ruins of Aomori III they also find the activation codes for the gate
 and activate it. The Shogunate begins sending explorers through the gate to
 the Sapporo system and start charting the other side of the gate.
@@ -490,7 +526,7 @@ the border. Although the degrans are technologically superior and have stronger
 ships, they lack the numbers to easily defeat the Alliance. This leads to a ten
 year war.
 
-### AE.712
+### AE.713
 
 #### November
 
@@ -499,7 +535,92 @@ Alliance fleet loses the second battle of Miyamoto and has to agree to the
 degran cease fire, an agreement that won’t lead to a real peace treaty until
 the birth of the Orion Alliance.
 
-### AE.2873
+### AE.970
+
+By this time a clear division forms within the Human Alliance. On one side
+there are the original members of the alliance, on the other side the faction
+gathering the countless new colonies, called the Frontier Colonies, that have
+been established in the space between the Shogunate and the rest of the
+original human nations. The original nations, the Shogunate included, are now
+called the National Sectors. The Shogunate is separated from the other sectors
+by the entire territory of the Frontier Colonies, and much of its territory
+lies beyond the Sapporo gate.
+
+The National Sectors were still adamant to rule over the colonies, while the
+Frontier Colonies were lobbying for more independence.
+
+The tension between the two factions kept growing over the next decade, in many
+cases leading to terrorist attacks.
+
+When the growing tension also leads to xenophobic attacks against the alfar, the
+Alfar Empire decides to leave the Human Alliance and close its borders to most
+humans except for some carefully vetted traders and diplomats.
+
+### AE.981
+
+The start of the Human Civil War.
+
+Differences between the National Sectors, and the Frontier Colonies lead to
+first small scale military clashes, later to an all out civil war between the
+original alliance members and the frontier powers.
+
+When the war started the National Sectors had a somewhat significant military
+and economic advantage over the Frontier Colonies, but the colonies had an
+overwhelmingly larger territory and population, which evened out the playing
+field.
+
+### AE.1001
+
+The collapse of the Human Alliance and the start of the Corporate War.
+
+By this time the Human Alliance was completely exhausted: both the National
+Sectors and the Frontier Colonies had their border territories
+attacked and devastated countless times. Finally the National Sectors agreed to
+dissolve the Human Alliance, and left the Frontier Colonies to themselves.
+
+Relations between the National Sectors remained strong, but the alliance
+between the various colonies wasn't a strong one. The Frontier Colonies became
+the wild west with warlords and corporations wrestling for control of the
+various star systems.
+
+At the end several of the largest corporations joined together to establish
+their own empire and conquer the rest of the colonies. Since they've also felt
+that the National Sectors might prove to be a threat to them in the future,
+they've also attacked the National Sectors. What followed was another bloody
+war that devastated a good portion of the Frontier Colonies. Most of the damage
+concentrated on the colonies, the national sectors remained more or less
+untouched outside some probing attacks on the borders. However, the National
+Sectors had enough eventually, and launched an offensive into corporate
+territory, that eventually defeated most of the corporate forces.
+
+### AE.1347
+
+The outbreak of the AI War. To avoid the loss of the Corporate War the
+remaining corporations authorized the release of unrestricted AI as a fighting
+force against the National Sectors.
+
+However, the AI decided that the best course of action to ensure victory was
+the total annihilation of humanity. So the AI forces started to destroy all
+human colonies they encountered, leading to the death of hundreds of billions.
+
+### AE.1414
+
+The end of the AI War. After years of fighting the National Sectors, led by
+the Shogunate Imperial Guard managed to destroy the last remaining AI outpost,
+and ended the AI War.
+
+At this stage the Frontier Colonies were mostly a wasteland. Once prospering
+colonies lay in ruins. The cost of rebuilding was estimated to be a staggering
+amount.
+
+Thus the National Sectors decided to abandon the Frontier Colonies completely,
+and focus on rebuilding and developing their own territory.
+
+Since then, the star systems of the Frontier Colonies are mostly a lawless
+territory ruled over by various warlords and megacorporations, the surviving
+colonists are rarely more than slaves for their overlords.
+
+### AE.2866
 
 #### February
 
@@ -514,13 +635,13 @@ wife die during the fighting, but Shinsei is saved by Nakamura Tetsuo's first
 officer. He takes Shinsei to his home system, Tochigi, in the territory of the
 Miyama Clan, and hides him in an orphanage.
 
-### AE.2879
+### AE.2881
 
 At the age of 15, to escape the orphanage, Shinsei joins the Miyama Clan Navy.
 His talents as a tactician are discovered and he is sent to the Imperial Fleet
 Academy.
 
-### AE.2890
+### AE.2885
 
 #### February
 
@@ -528,7 +649,7 @@ Nakamura Shinsei graduates from the Imperial Fleet Academy and returns to
 Tochigi, where, as the cost of his studies, he has to swear loyalty to the
 Miyama Clan and rejoin the Miyama Clan Navy as a retainer.
 
-One day later the Miyama Ichigo launches his doomed rebellion against the
+One day later Miyama Ichigo launches his doomed rebellion against the
 Shogunate.
 
 #### March
@@ -543,4 +664,14 @@ corvette Shiratsuyu, but without a chance of further promotion. That's when he
 is suddenly transferred to the Imperial Guard and promoted to lieutenant
 commander.
 
+### AE.2894
+
+The War of the Empire of the Rising Sun.
+
 ### AE.2895 (AD 2012)
+
+The year of the Vontor War.
+
+### AE.2896
+
+The foundation of the Orion Alliance.

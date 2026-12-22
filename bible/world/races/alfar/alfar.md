@@ -73,17 +73,18 @@ the race devote their time to research and exploration.
 
 ## Society
 
-The Alfar Empire is a matriarchal kingdom ruled by a queen. The royal bloodline
-has absolute authority over all their subjects, but everyday management of the
-empire is left to the Council of Twelve, the heads of the largest alfar noble
-houses. Members of the twelve houses also have rights equal to a feudal lord to
-oversee their own territories within the empire.
+The Alfar Empire is a matriarchal empire ruled by an empress. The royal
+bloodline has absolute authority over all their subjects, but everyday
+management of the empire is left to the Council of Twelve, the heads of the
+largest alfar noble houses. Members of the twelve houses also have rights equal
+to a feudal lord to oversee their own territories within the empire.
 
-The rest of the alfar civilization is surprisingly homogeneous with all members
-of the race treated equally, with the sole exceptions of the alfar without
-magical abilities, who are abandoned by the rest of alfar society, and left
-to survive in the few slums within the empire. Many of these alfar actually end
-up leaving the empire, and in most cases settling in human worlds.
+The rest of the alfar civilization is surprisingly homogeneous with all
+commoner members of the race treated equally, with the sole exceptions of the
+alfar without magical abilities, who are abandoned by the rest of alfar
+society, and left to survive in the few slums within the empire. Many of these
+alfar actually end up leaving the empire, and in most cases settling in human
+worlds.
 
 ## Technology
 

@@ -80,7 +80,7 @@ A man with a history of fighting through his whole life. Born in the frontier he
 
 ## Background
 
-he commander-in-chief of the NAU Navy and the father of Freya Wilder.
+The commander-in-chief of the NAU Navy and the father of Freya Wilder.
 
 He joined to the army of one of the megacorporations and soon got his own ship to command. From there his career has risen all the way to be fleet commander. But he got fed up with the way the corporations handled things and left to join the NAU Navy, just to be faced with even more hidden agendas and political fighting. He made it his goal to try to change things, and over the years he managed to get to be promoted to commander of the NAU Navy.
 

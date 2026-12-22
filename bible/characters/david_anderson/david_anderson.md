@@ -48,8 +48,8 @@ status: draft
 
 ## Affiliations
 
-- European Union Navy
-- European Union Special Forces
+- North Atlantic Union Navy
+- North Atlantic Union Special Forces
 - Yamamoto Clan
 - Empire of the Rising Sun
 - Orion Alliance
@@ -85,7 +85,7 @@ dedicated to completing his mission, and also to the wellbeing of his men.
 
 ## Background
 
-He was born in the frontier, but served in the EU Navy then the EU special
+He was born in the frontier, but served in the NAU Navy then the NAU special
 forces before becoming a mercenary specializing in protecting VIPs of big
 companies.
 

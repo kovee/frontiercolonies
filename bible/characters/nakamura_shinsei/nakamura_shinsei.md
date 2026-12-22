@@ -18,7 +18,7 @@ Main protagonist
 
 - **Race**: atlantean
 - **Gender**: male
-- **Age**: 20
+- **Age**: 27
 - **Hair**: dark blue, short
 - **Eyes**: blue
 - **Height**: 185 cm

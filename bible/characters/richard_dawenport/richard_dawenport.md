@@ -80,7 +80,7 @@ He’s extremely xenophobic, he cannot tolerate any alien races, and his plan is
 
 ## Background
 
-The president of the North American Union, a man in his fifties. He is obsessed by the heritage of Atlantis, and he does everything to gather all the remaining relics to gain ultimate power and eventually become the ruler of the galaxy.
+The president of the North Atlantic Union, a man in his fifties. He is obsessed by the heritage of Atlantis, and he does everything to gather all the remaining relics to gain ultimate power and eventually become the ruler of the galaxy.
 
 ## Speech Patterns
 

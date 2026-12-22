@@ -51,7 +51,7 @@ status: draft
 
 ## Affiliations
 
-- Alfar Royal Family, princess, heir to the throne
+- Alfar Royal Family, princess, third heir to the throne
 - Empire of the Rising Sun
 - Orion Alliance
 
@@ -60,6 +60,9 @@ status: draft
 She’s typical alfar, proud and reserved, rarely involving herself too much
 with humans. She is also the scientist type, always looking for the scientific
 explanation of everything.
+
+She is short for a typical alfar, which made her extremly protective of her
+height, so any references to that can trigger her easily.
 
 ### Core Traits
 
@@ -88,13 +91,11 @@ explanation of everything.
 
 ## Background
 
-She is the first princess of Alfheim, heir of the Alfar throne.
+She is the third princess of Alfheim, third heir of the Alfar throne.
 
 Despite her young age she’s been considered the best pilot of Alfheim. She is
-also a good archeologist, looking to uncover the strange ancestry legends of
-Alfheim, and the still unanswered question of what’s the relation between humans
-and alfar, since the two races were supposed to have evolved separately in
-different parts of the galaxy, yet they mostly share the same DNA.
+also a good archeologist, looking to uncover the strange ancestry connecting
+alfar, humans, dvergar and the atlanteans.
 
 ## Speech Patterns
 

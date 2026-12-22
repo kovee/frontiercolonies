@@ -105,7 +105,7 @@ invaded by the neighboring moon and the royal family was massacred. The guard
 received a lethal wound, but managed to get the girl into the safety of a
 shuttle and launch her into space hoping someone would find her.
 
-After she has been found by the EU battleship Avalon, she has been taken in and
+After she has been found by the NAU battleship Avalon, she has been taken in and
 raised by the ship’s captain, Pierre Falco. She had spent most of her childhood
 aboard the battleship. She has always been aware that she has been found in
 space, but doesn’t know about her royal ancestry, nor does anyone in human
@@ -122,8 +122,8 @@ medicine, and by occasionally drinking animal blood, but if she does not get
 her medicine in 24 hours, she cannot resist her ancestry anymore, and becomes
 dangerous to anyone nearby.
 
-Her father wanted her to follow in his steps and join the EU fleet, but she
-wanted adventure, so she left the EU and went to the frontier. That’s when she
+Her father wanted her to follow in his steps and join the NAU fleet, but she
+wanted adventure, so she left the NAU and went to the frontier. That’s when she
 met David Anderson, who trained her to be one of the best bounty hunters. She
 has been working for him ever since.
 

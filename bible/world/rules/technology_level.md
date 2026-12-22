@@ -81,9 +81,9 @@ the notes for their current state. The power tiers refer to
 | [Altairian](../races/altairian/altairian.md) | 2.38 | III | Among the best in the galaxy in cyber-technology and implants. |
 | [Grey](../races/grey/grey.md) | 2.37 | III | Technologically superior to humanity in the First Grey War. |
 | [Alfar](../races/alfar/alfar.md) | 2.35 | III | Has fought the Greys for centuries; slightly ahead of humanity. |
-| [Human](../races/human/human.md) | 2.3 | III | About 1,000 star systems colonized. |
+| [Degran](../races/degran/degran.md) | 2.35 | III | Technologically superior to humanity in the Degran War. |
+| [Human](../races/human/human.md) | 2.3 | III | A few thousand star systems colonized. |
 | [Vontor](../races/vontor/vontor.md) | 2.1 | III | – |
-| [Degran](../races/degran/degran.md) | 2.0 | III | – |
 | [Predan](../races/predan/predan.md) | 1.9 | III | Aggressive clans allied with the Japanese Shogunate. |
 | [Dvergar](../races/dvergar/dvergar.md) | 1.8 | IV | Grumpy space dwarves. |
 
@@ -367,7 +367,7 @@ Other features of this age:
 | 2.0 | Interstellar Age | 10<sup>26</sup>–10<sup>27</sup> W | Another star system colonized; the second space age begins. Some complete their Dyson swarm. First warp drive and FTL travel. Crewed ships are preferred for exploring the stars. The danger of hostile aliens peaks before the species spreads out. Virtual worlds can fully simulate reality. Monopole weapons, regulated by an anti-alien convention, replace antimatter weapons. Cryogenic sleep for interstellar trips; antimatter and tokamak engines. |
 | 2.1 | HoloAge | 10<sup>27</sup>–10<sup>28</sup> W | Several star systems colonized. Some complete a Matrioshka brain. A brown dwarf is ignited into a star using fusion reactors. Holograms become indistinguishable from reality and holosuites become addictive. New star engines; the Nicoll-Dyson beam is built as an interstellar defence weapon. Holograms come alive, risking a second technological singularity. Colonizing many exoplanets launches xenobiology. Colonists begin to genetically diverge. |
 | 2.2 | XenoAge | 10<sup>28</sup>–10<sup>29</sup> W | 100 star systems colonized. Meetings with alien species of similar level, leading to trade or war. Interstellar communication systems. Weapons are reserved for alien threats. Interstellar tracking around the Dyson sphere, which is turning from a swarm into a solid shell. |
-| 2.3 | Transhuman Age | 10<sup>29</sup>–10<sup>30</sup> W | 1,000 star systems colonized. Natural wormholes explored. First object sent into intergalactic space. Settlers grow independent in their own colonies. |
+| 2.3 | Transhuman Age | 10<sup>29</sup>–10<sup>30</sup> W | A few thousand star systems colonized. Natural wormholes explored. First object sent into intergalactic space. Settlers grow independent in their own colonies. |
 | 2.4 | Posthuman Age | 10<sup>30</sup>–10<sup>31</sup> W | 10,000 star systems colonized. Wormholes and stargates are used because FTL is too slow for the distances. Colonies founded long ago become separate peoples with their own cultures. The 2D-bit drive is built. |
 | 2.5 | Age of Essence | 10<sup>31</sup>–10<sup>32</sup> W | 100,000 star systems colonized. First time travel through relativistic time dilation. Huge Matrioshka brains merge a civilization with its own data. Dyson spheres are now solid. |
 | 2.6 | Dark Matter Age | 10<sup>32</sup>–10<sup>33</sup> W | 1,000,000 star systems colonized. The species may reach sophonce and become a leading power in a galaxy of cooperation and trade against common threats. Dark energy reactors are built, with several catastrophic core failures. |

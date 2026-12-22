@@ -41,7 +41,7 @@ They almost never leave their empire, because that's the only place they feel co
 
 When entering other territories, degrans travel in a special personal transportation device filled with acid and equipped with various manipulation equipment and defensive systems.
 
-- **Kardashev type**: 2.0 (see [Technology Level](../../rules/technology_level.md#races-of-the-frontier-colonies-universe))
+- **Kardashev type**: 2.35 (see [Technology Level](../../rules/technology_level.md#races-of-the-frontier-colonies-universe))
 - **Power tier**: III (see [Power Generation](../../rules/power_generation.md))
 
 ## Visuals

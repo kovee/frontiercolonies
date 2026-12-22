@@ -6,7 +6,7 @@ status: draft
 
 ## Overview
 
-**Founded**: BE.32
+**Founded**: BE.30
 **Primary Race**: human
 **Technology Level**: [THE TECHNOLOGY LEVEL OF THE EMPIRE IN MIN/GENERAL/MAX FORMAT]
 **Star Systems**: 722
@@ -29,7 +29,7 @@ The Japanese Shogunate is the most advanced of the human empires.
 
 ## Geography
 
-[GEOGRAPHICAL DESCRIPTION OF THE EMPIRE]
+The Shogunate is one of the National Sectors, but it is separated from the other sectors by the entire territory of the Frontier Colonies. Much of its territory lies beyond the Sapporo gate, which connects the Aomori system to the Sapporo system (see [World History](../../world_history.md#ae674)).
 
 ## Technology
 

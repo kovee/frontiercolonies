@@ -33,7 +33,7 @@ The xrath are not purely a product of natural evolution. Over their long history
 
 ## Society
 
-Xrath society is a hive civilization divided into castes: queens, matrons, warriors, workers and scouts. The xrath are expansionist and territorial, and they rule vast regions of space. In the First Xrath Invasion, they nearly wiped out the great races of the Milky Way; the amtars are one of only two races that survived it.
+Xrath society is a hive civilization divided into castes: queens, matrons, warriors, workers and scouts. The xrath are expansionist and territorial, and they rule vast regions of space. In the First Xrath Invasion, they nearly wiped out the great races of the Milky Way; the amtars are one of the few races that survived it without devastating losses.
 
 ## Technology
 
